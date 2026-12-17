@@ -1,0 +1,13 @@
+﻿id_klienta,imie,nazwisko,miasto,email
+1,Anna,Kowalska,Lublin,anna.kowalska@example.com
+2,Piotr,Nowak,Warszawa,piotr.nowak@example.com
+3,Katarzyna,Wiśniewska,Kraków,katarzyna.wisniewska@example.com
+4,Michał,Wójcik,Lublin,michal.wojcik@example.com
+5,Agnieszka,Kamińska,Gdańsk,agnieszka.kaminska@example.com
+6,Tomasz,Lewandowski,Wrocław,tomasz.lewandowski@example.com
+7,Magdalena,Zielińska,Poznań,magdalena.zielinska@example.com
+8,Paweł,Szymański,Lublin,pawel.szymanski@example.com
+9,Joanna,Woźniak,Łódź,joanna.wozniak@example.com
+10,Krzysztof,Dąbrowski,Warszawa,krzysztof.dabrowski@example.com
+11,Ewa,Kozłowska,Kraków,ewa.kozlowska@example.com
+12,Marcin,Jankowski,Gdańsk,marcin.jankowski@example.com

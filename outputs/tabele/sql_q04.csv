@@ -1,0 +1,9 @@
+﻿plec,grupa_wiekowa,liczba,chorzy,odsetek_chorych,sr_cholesterol,sr_cisnienie
+Kobieta,do 44,15,1,6.7,227.6,118.9
+Kobieta,45–54,25,1,4.0,245.4,128.2
+Kobieta,55–64,40,21,52.5,278.6,139.8
+Kobieta,65+,17,2,11.8,276.4,138.5
+Mężczyzna,do 44,40,13,32.5,228.2,125.8
+Mężczyzna,45–54,63,29,46.0,240.8,127.0
+Mężczyzna,55–64,79,54,68.4,241.2,134.7
+Mężczyzna,65+,24,18,75.0,250.5,137.1

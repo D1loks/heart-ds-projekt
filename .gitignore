@@ -1,0 +1,44 @@
+# ---------- Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# ---------- środowiska wirtualne i sekrety
+.venv/
+venv/
+env/
+.env
+
+# ---------- testy i narzędzia
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# ---------- IDE
+.idea/
+.vscode/
+*.iml
+
+# ---------- system operacyjny
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------- pliki tymczasowe i generowane przez kod (do odtworzenia poleceniem `python main.py`)
+# tymczasowy plik ok. 75 MB z testu Big Data (kod sam go usuwa)
+outputs/_big_test.csv
+# bazy SQLite (heart.db, sklep_internetowy.db) – powstają przy uruchomieniu
+*.db
+# pliki tymczasowe Worda
+~$*.docx
+*.tmp
+
+# Wykresy, tabele CSV i results.json w outputs/ są zostawione w repozytorium (podgląd wyników bez uruchamiania).
+# Jeśli wolisz repozytorium tylko z kodem, odkomentuj dwie linie poniżej:
+# outputs/
+# data/processed/

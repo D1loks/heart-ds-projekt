@@ -1,0 +1,151 @@
+﻿id_zamowienia,data,produkt,kategoria,cena,ilosc,miasto,platnosc
+1,2025-02-27,Drukarka laserowa,Urządzenia biurowe,785.4,1,Warszawa,BLIK
+2,2025-02-22,Dysk SSD 1TB,Podzespoły,401.03,3,Lublin,Gotówka
+3,2025-01-16,Laptop Lenovo,Komputery,2617.98,1,Białystok,Karta
+4,2025-04-12,Słuchawki,Audio,237.95,2,Rzeszów,BLIK
+5,2025-10-29,Tablet Lenovo,Tablety,1060.96,3,Warszawa,Gotówka
+6,2025-05-23,Smartfon Samsung,Telefony,1795.27,4,Kraków,Karta
+7,2025-07-14,Laptop Dell,Komputery,3180.61,3,Białystok,Przelew
+8,2025-08-24,Laptop Lenovo,Komputery,2816.23,5,Rzeszów,Karta
+9,2025-05-31,Słuchawki,Audio,242.12,2,Kraków,BLIK
+10,2025-02-05,Dysk SSD 1TB,Podzespoły,361.66,1,Kraków,Karta
+11,2025-02-21,Klawiatura mechaniczna,Akcesoria,274.63,2,Kraków,BLIK
+12,2025-07-01,Smartfon Samsung,Telefony,1811.69,1,Gdańsk,Karta
+13,2025-11-22,Głośnik Bluetooth,Audio,293.69,2,Warszawa,Gotówka
+14,2025-05-19,Smartfon Xiaomi,Telefony,1563.57,2,Białystok,BLIK
+15,2025-06-16,Drukarka laserowa,Urządzenia biurowe,896.63,3,Warszawa,Karta
+16,2025-07-25,Smartfon Samsung,Telefony,1829.39,1,Białystok,Przelew
+17,2025-12-02,Klawiatura mechaniczna,Akcesoria,279.97,3,Gdańsk,Gotówka
+18,2025-05-16,Monitor 24 cale,Akcesoria,612.52,2,Białystok,Przelew
+19,2025-10-27,Dysk SSD 1TB,Podzespoły,385.53,2,Kraków,BLIK
+20,2025-09-18,Monitor 24 cale,Akcesoria,649.33,3,Lublin,BLIK
+21,2025-03-23,Drukarka laserowa,Urządzenia biurowe,889.72,1,Lublin,Gotówka
+22,2025-11-02,Smartfon Xiaomi,Telefony,1565.1,2,Białystok,Karta
+23,2025-02-28,Drukarka laserowa,Urządzenia biurowe,874.71,2,Kraków,Przelew
+24,2025-05-31,Laptop Dell,Komputery,3364.51,2,Gdańsk,Przelew
+25,2025-04-02,Słuchawki,Audio,230.28,1,Gdańsk,Przelew
+26,2025-09-17,Drukarka laserowa,Urządzenia biurowe,864.82,1,Warszawa,Karta
+27,2025-06-15,Głośnik Bluetooth,Audio,309.43,1,Kraków,Przelew
+28,2025-01-30,Klawiatura mechaniczna,Akcesoria,268.39,2,Lublin,Karta
+29,2025-09-06,Dysk SSD 1TB,Podzespoły,409.72,5,Białystok,BLIK
+30,2025-12-04,Monitor 24 cale,Akcesoria,647.43,2,Kraków,Gotówka
+31,2025-10-04,Klawiatura mechaniczna,Akcesoria,291.44,2,Gdańsk,Przelew
+32,2025-12-10,Smartfon Xiaomi,Telefony,1484.77,1,Białystok,Gotówka
+33,2025-05-07,Laptop Dell,Komputery,3250.24,1,Białystok,BLIK
+34,2025-04-23,Głośnik Bluetooth,Audio,285.56,2,Lublin,BLIK
+35,2025-01-17,Laptop Dell,Komputery,3595.64,1,Warszawa,Przelew
+36,2025-09-06,Drukarka laserowa,Urządzenia biurowe,811.14,1,Białystok,Gotówka
+37,2025-08-31,Klawiatura mechaniczna,Akcesoria,293.78,1,Lublin,Gotówka
+38,2025-08-05,Smartfon Samsung,Telefony,1872.98,3,Lublin,Karta
+39,2025-07-26,Laptop Lenovo,Komputery,2902.24,3,Lublin,BLIK
+40,2025-04-08,Klawiatura mechaniczna,Akcesoria,281.63,1,Warszawa,Przelew
+41,2025-05-08,Tablet Lenovo,Tablety,1165.91,1,Białystok,Karta
+42,2025-11-30,Laptop Lenovo,Komputery,3023.68,3,Lublin,BLIK
+43,2025-07-28,Monitor 24 cale,Akcesoria,648.51,1,Rzeszów,Karta
+44,2025-07-14,Monitor 24 cale,Akcesoria,598.22,1,Rzeszów,Przelew
+45,2025-12-23,Smartfon Xiaomi,Telefony,1556.1,5,Białystok,Gotówka
+46,2025-04-08,Monitor 24 cale,Akcesoria,628.86,4,Białystok,Karta
+47,2025-06-10,Dysk SSD 1TB,Podzespoły,362.37,2,Białystok,BLIK
+48,2025-09-18,Laptop Lenovo,Komputery,2611.89,1,Białystok,Karta
+49,2025-05-01,Drukarka laserowa,Urządzenia biurowe,836.91,4,Białystok,BLIK
+50,2025-11-01,Głośnik Bluetooth,Audio,287.17,1,Gdańsk,Przelew
+51,2025-04-15,Mysz bezprzewodowa,Akcesoria,123.26,1,Kraków,Gotówka
+52,2025-12-10,Monitor 24 cale,Akcesoria,665.13,2,Lublin,Karta
+53,2025-11-15,Tablet Lenovo,Tablety,1187.73,5,Lublin,BLIK
+54,2025-05-16,Słuchawki,Audio,216.47,1,Lublin,BLIK
+55,2025-05-26,Smartfon Samsung,Telefony,1795.96,3,Gdańsk,Przelew
+56,2025-12-01,Głośnik Bluetooth,Audio,311.44,2,Białystok,Przelew
+57,2025-02-23,Drukarka laserowa,Urządzenia biurowe,909.69,1,Lublin,Karta
+58,2025-10-11,Dysk SSD 1TB,Podzespoły,368.5,1,Warszawa,Przelew
+59,2025-12-18,Klawiatura mechaniczna,Akcesoria,286.01,1,Rzeszów,Przelew
+60,2025-02-17,Laptop Lenovo,Komputery,2860.16,3,Lublin,Karta
+61,2025-03-08,Smartfon Samsung,Telefony,1941.68,1,Gdańsk,Gotówka
+62,2025-12-28,Słuchawki,Audio,227.34,1,Lublin,BLIK
+63,2025-01-19,Słuchawki,Audio,242.31,2,Warszawa,Gotówka
+64,2025-01-22,Monitor 24 cale,Akcesoria,630.06,3,Lublin,Przelew
+65,2025-12-16,Klawiatura mechaniczna,Akcesoria,268.78,1,Białystok,Gotówka
+66,2025-03-21,Głośnik Bluetooth,Audio,331.12,1,Warszawa,BLIK
+67,2025-01-13,Smartfon Xiaomi,Telefony,1375.61,4,Rzeszów,BLIK
+68,2025-03-23,Mysz bezprzewodowa,Akcesoria,125.52,1,Lublin,Gotówka
+69,2025-04-13,Klawiatura mechaniczna,Akcesoria,294.18,2,Kraków,BLIK
+70,2025-01-13,Klawiatura mechaniczna,Akcesoria,287.17,1,Kraków,Karta
+71,2025-06-29,Mysz bezprzewodowa,Akcesoria,122.72,1,Białystok,Przelew
+72,2025-03-01,Laptop Lenovo,Komputery,2968.91,1,Białystok,Przelew
+73,2025-02-25,Laptop Lenovo,Komputery,2843.26,1,Kraków,Gotówka
+74,2025-09-19,Głośnik Bluetooth,Audio,290.94,3,Warszawa,Przelew
+75,2025-12-29,Laptop Lenovo,Komputery,2771.35,2,Białystok,BLIK
+76,2025-08-09,Smartfon Samsung,Telefony,1769.27,2,Kraków,Przelew
+77,2025-03-05,Drukarka laserowa,Urządzenia biurowe,879.89,1,Kraków,Gotówka
+78,2025-07-26,Smartfon Samsung,Telefony,1959.95,2,Warszawa,Gotówka
+79,2025-07-14,Drukarka laserowa,Urządzenia biurowe,874.12,4,Białystok,Przelew
+80,2025-10-08,Smartfon Xiaomi,Telefony,1527.42,1,Warszawa,Gotówka
+81,2025-11-07,Głośnik Bluetooth,Audio,317.67,2,Rzeszów,BLIK
+82,2025-08-31,Słuchawki,Audio,240.81,4,Gdańsk,BLIK
+83,2025-02-13,Drukarka laserowa,Urządzenia biurowe,820.59,2,Białystok,Przelew
+84,2025-05-01,Laptop Dell,Komputery,3494.0,1,Warszawa,BLIK
+85,2025-01-24,Laptop Lenovo,Komputery,2685.69,2,Lublin,Gotówka
+86,2025-11-19,Smartfon Xiaomi,Telefony,1467.56,2,Rzeszów,Gotówka
+87,2025-05-05,Smartfon Xiaomi,Telefony,1368.24,2,Lublin,Gotówka
+88,2025-04-01,Klawiatura mechaniczna,Akcesoria,293.62,2,Rzeszów,Karta
+89,2025-05-08,Słuchawki,Audio,245.36,1,Warszawa,Gotówka
+90,2025-09-29,Drukarka laserowa,Urządzenia biurowe,916.35,2,Rzeszów,Gotówka
+91,2025-08-17,Słuchawki,Audio,244.62,2,Rzeszów,Gotówka
+92,2025-05-07,Mysz bezprzewodowa,Akcesoria,126.53,1,Białystok,Gotówka
+93,2025-05-03,Drukarka laserowa,Urządzenia biurowe,819.35,1,Kraków,BLIK
+94,2025-06-21,Mysz bezprzewodowa,Akcesoria,116.54,2,Warszawa,BLIK
+95,2025-07-16,Klawiatura mechaniczna,Akcesoria,288.69,2,Lublin,Gotówka
+96,2025-06-19,Smartfon Xiaomi,Telefony,1459.89,1,Warszawa,Gotówka
+97,2025-10-27,Smartfon Xiaomi,Telefony,1553.49,1,Białystok,Gotówka
+98,2025-01-04,Tablet Lenovo,Tablety,1177.92,1,Rzeszów,Gotówka
+99,2025-10-07,Słuchawki,Audio,241.04,3,Rzeszów,BLIK
+100,2025-08-12,Mysz bezprzewodowa,Akcesoria,119.72,1,Gdańsk,Gotówka
+101,2025-03-26,Dysk SSD 1TB,Podzespoły,411.25,4,Białystok,Karta
+102,2025-10-31,Smartfon Xiaomi,Telefony,1464.94,1,Gdańsk,Gotówka
+103,2025-08-25,Monitor 24 cale,Akcesoria,616.9,1,Kraków,BLIK
+104,2025-06-17,Tablet Lenovo,Tablety,1071.4,3,Kraków,Gotówka
+105,2025-02-11,Mysz bezprzewodowa,Akcesoria,119.43,2,Lublin,Przelew
+106,2025-11-29,Klawiatura mechaniczna,Akcesoria,260.67,4,Lublin,Karta
+107,2025-04-13,Klawiatura mechaniczna,Akcesoria,295.2,2,Warszawa,BLIK
+108,2025-12-09,Tablet Lenovo,Tablety,1032.13,4,Rzeszów,Przelew
+109,2025-03-27,Smartfon Samsung,Telefony,1932.19,4,Gdańsk,Karta
+110,2025-06-09,Monitor 24 cale,Akcesoria,609.24,1,Kraków,Gotówka
+111,2025-04-12,Smartfon Xiaomi,Telefony,1351.63,2,Gdańsk,BLIK
+112,2025-12-23,Laptop Dell,Komputery,3548.23,3,Białystok,Karta
+113,2025-01-22,Głośnik Bluetooth,Audio,302.42,1,Kraków,Karta
+114,2025-11-28,Słuchawki,Audio,224.16,3,Rzeszów,Karta
+115,2025-07-05,Smartfon Xiaomi,Telefony,1481.46,3,Gdańsk,BLIK
+116,2025-04-01,Smartfon Xiaomi,Telefony,1504.24,4,Kraków,Gotówka
+117,2025-08-12,Tablet Lenovo,Tablety,1157.33,2,Kraków,BLIK
+118,2025-05-23,Laptop Dell,Komputery,3607.61,1,Rzeszów,Gotówka
+119,2025-01-15,Smartfon Samsung,Telefony,1898.27,1,Rzeszów,BLIK
+120,2025-05-13,Smartfon Samsung,Telefony,1851.46,3,Gdańsk,Przelew
+121,2025-01-06,Słuchawki,Audio,230.61,1,Warszawa,Gotówka
+122,2025-10-12,Tablet Lenovo,Tablety,1145.44,2,Gdańsk,Gotówka
+123,2025-01-09,Tablet Lenovo,Tablety,1028.38,1,Gdańsk,BLIK
+124,2025-12-06,Mysz bezprzewodowa,Akcesoria,121.57,2,Białystok,Przelew
+125,2025-10-09,Smartfon Xiaomi,Telefony,1410.74,2,Kraków,Przelew
+126,2025-04-29,Mysz bezprzewodowa,Akcesoria,112.72,1,Lublin,BLIK
+127,2025-04-21,Klawiatura mechaniczna,Akcesoria,290.69,1,Białystok,Przelew
+128,2025-04-10,Laptop Dell,Komputery,3289.16,1,Kraków,Karta
+129,2025-10-01,Dysk SSD 1TB,Podzespoły,366.7,1,Lublin,Przelew
+130,2025-03-06,Dysk SSD 1TB,Podzespoły,398.6,3,Lublin,Karta
+131,2025-05-26,Głośnik Bluetooth,Audio,308.48,1,Warszawa,Karta
+132,2025-09-02,Mysz bezprzewodowa,Akcesoria,112.59,1,Rzeszów,Karta
+133,2025-11-19,Głośnik Bluetooth,Audio,319.25,1,Białystok,Przelew
+134,2025-05-08,Laptop Dell,Komputery,3192.44,3,Białystok,BLIK
+135,2025-07-14,Słuchawki,Audio,228.18,1,Białystok,Gotówka
+136,2025-10-19,Mysz bezprzewodowa,Akcesoria,122.32,2,Gdańsk,Karta
+137,2025-11-17,Klawiatura mechaniczna,Akcesoria,267.05,2,Warszawa,BLIK
+138,2025-10-10,Monitor 24 cale,Akcesoria,605.81,1,Rzeszów,Gotówka
+139,2025-01-17,Mysz bezprzewodowa,Akcesoria,114.84,2,Gdańsk,Gotówka
+140,2025-12-18,Laptop Dell,Komputery,3254.98,1,Gdańsk,BLIK
+141,2025-02-28,Smartfon Xiaomi,Telefony,1460.34,2,Kraków,BLIK
+142,2025-01-31,Laptop Dell,Komputery,3218.26,1,Gdańsk,Przelew
+143,2025-03-05,Tablet Lenovo,Tablety,1094.49,1,Rzeszów,Przelew
+144,2025-10-04,Słuchawki,Audio,229.77,1,Lublin,Gotówka
+145,2025-06-15,Dysk SSD 1TB,Podzespoły,396.47,1,Warszawa,Karta
+146,2025-05-18,Drukarka laserowa,Urządzenia biurowe,860.37,3,Warszawa,Gotówka
+147,2025-11-30,Słuchawki,Audio,227.87,1,Białystok,Gotówka
+148,2025-09-09,Drukarka laserowa,Urządzenia biurowe,913.79,2,Rzeszów,Przelew
+149,2025-12-10,Smartfon Samsung,Telefony,1779.8,1,Rzeszów,Gotówka
+150,2025-12-06,Mysz bezprzewodowa,Akcesoria,128.55,3,Białystok,Karta

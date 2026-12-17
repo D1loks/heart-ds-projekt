@@ -1,0 +1,3056 @@
+{
+  "zadanie2": {
+    "przed": {
+      "rekordy": 20,
+      "kolumny_liczba": 8,
+      "kolumny": [
+        "id",
+        "data",
+        "kategoria",
+        "produkt",
+        "cena",
+        "ilosc",
+        "miasto",
+        "ocena"
+      ],
+      "typy": {
+        "id": "int64",
+        "data": "str",
+        "kategoria": "str",
+        "produkt": "str",
+        "cena": "float64",
+        "ilosc": "float64",
+        "miasto": "str",
+        "ocena": "float64"
+      },
+      "braki": {
+        "id": 0,
+        "data": 0,
+        "kategoria": 0,
+        "produkt": 0,
+        "cena": 1,
+        "ilosc": 1,
+        "miasto": 0,
+        "ocena": 1
+      },
+      "braki_proc": {
+        "id": 0.0,
+        "data": 0.0,
+        "kategoria": 0.0,
+        "produkt": 0.0,
+        "cena": 5.0,
+        "ilosc": 5.0,
+        "miasto": 0.0,
+        "ocena": 5.0
+      },
+      "duplikaty_pelne": 0
+    },
+    "braki_przed": [
+      {
+        "kolumna": "cena",
+        "braki": 1,
+        "procent": 5.0
+      },
+      {
+        "kolumna": "ilosc",
+        "braki": 1,
+        "procent": 5.0
+      },
+      {
+        "kolumna": "ocena",
+        "braki": 1,
+        "procent": 5.0
+      }
+    ],
+    "tekst": {
+      "kategorie_przed": [
+        "Dom",
+        "Elektronika",
+        "Odzież",
+        "Sport",
+        "dom",
+        "elektronika",
+        "odziez"
+      ],
+      "kategorie_po": [
+        "Dom",
+        "Elektronika",
+        "Odzież",
+        "Sport"
+      ],
+      "miasta_przed": [
+        "Gdansk",
+        "Gdańsk",
+        "Krakow",
+        "Kraków",
+        "Lodz",
+        "Poznan",
+        "Poznań",
+        "Warszawa",
+        "Wrocław",
+        "warszawa",
+        "wroclaw",
+        "Łódź"
+      ],
+      "miasta_po": [
+        "Gdańsk",
+        "Kraków",
+        "Poznań",
+        "Warszawa",
+        "Wrocław",
+        "Łódź"
+      ]
+    },
+    "duplikaty_pelne": 0,
+    "duplikaty_biznesowe": [
+      {
+        "id": 12,
+        "data": "2026-01-16",
+        "produkt": "Monitor",
+        "cena": 899.99,
+        "ilosc": 2.0,
+        "miasto": "Warszawa"
+      },
+      {
+        "id": 16,
+        "data": "2026-01-20",
+        "produkt": "Rower",
+        "cena": 4500.0,
+        "ilosc": 1.0,
+        "miasto": "Kraków"
+      },
+      {
+        "id": 20,
+        "data": "2026-01-24",
+        "produkt": "Telefon",
+        "cena": 2499.99,
+        "ilosc": 1.0,
+        "miasto": "Warszawa"
+      }
+    ],
+    "duplikaty": {
+      "przed": 20,
+      "duplikaty": 3,
+      "po": 17
+    },
+    "bledne": {
+      "ilosc": [
+        {
+          "id": 17,
+          "produkt": "Lampa",
+          "ilosc": -2.0
+        }
+      ],
+      "ocena": [
+        {
+          "id": 18,
+          "produkt": "Stół",
+          "ocena": 6.0
+        }
+      ]
+    },
+    "braki_do_uzupelnienia": {
+      "cena": 1,
+      "ilosc": 2,
+      "ocena": 2
+    },
+    "uzupelnienia": {
+      "mediana_ceny_globalna": 224.99,
+      "strategia_ceny": "grupowa",
+      "mediana_ilosci": 2.0,
+      "mediana_oceny": 5.0
+    },
+    "odstajace_cena": {
+      "dolna_granica": -1025.01,
+      "gorna_granica": 2054.99,
+      "rekordy": [
+        {
+          "id": 1,
+          "produkt": "Laptop",
+          "cena": 3499.99
+        },
+        {
+          "id": 15,
+          "produkt": "Rower",
+          "cena": 4500.0
+        },
+        {
+          "id": 19,
+          "produkt": "Telefon",
+          "cena": 2499.99
+        }
+      ]
+    },
+    "po": {
+      "rekordy": 17,
+      "braki": 0,
+      "duplikaty": 0,
+      "srednia_cena": 894.7,
+      "max_cena": 4500.0,
+      "min_cena": 59.99,
+      "wartosc_sprzedazy": 24459.66,
+      "kategorie": {
+        "Elektronika": 6,
+        "Odzież": 4,
+        "Dom": 4,
+        "Sport": 3
+      },
+      "sprzedaz_wg_kategorii": {
+        "Dom": 1839.94,
+        "Elektronika": 16369.85,
+        "Odzież": 1259.91,
+        "Sport": 4989.96
+      },
+      "sprzedaz_wg_miasta": {
+        "Gdańsk": 5779.9,
+        "Kraków": 5199.97,
+        "Poznań": 489.96,
+        "Warszawa": 11569.92,
+        "Wrocław": 859.97,
+        "Łódź": 559.94
+      },
+      "typy": {
+        "id": "int64",
+        "data": "datetime64[us]",
+        "kategoria": "str",
+        "produkt": "str",
+        "cena": "float64",
+        "ilosc": "int64",
+        "miasto": "str",
+        "ocena": "int64",
+        "wartosc_sprzedazy": "float64"
+      }
+    },
+    "porownanie": {
+      "rekordy": [
+        20,
+        17
+      ],
+      "braki": [
+        3,
+        0
+      ],
+      "srednia_cena": [
+        1168.94,
+        894.7
+      ],
+      "srednia_ilosc": [
+        1.74,
+        2.06
+      ],
+      "srednia_ocena": [
+        4.63,
+        4.53
+      ],
+      "unikalne_miasta": [
+        12,
+        6
+      ],
+      "unikalne_kategorie": [
+        7,
+        4
+      ]
+    }
+  },
+  "zadanie3": {
+    "n": 899,
+    "n_kolumn": 16,
+    "braki": {
+      "osrodek": 0,
+      "wiek": 0,
+      "plec": 0,
+      "typ_bolu": 0,
+      "cisnienie_spocz": 60,
+      "cholesterol": 202,
+      "cukier_na_czczo": 90,
+      "tetno_max": 55,
+      "dlawica_wysilkowa": 55,
+      "oldpeak": 62,
+      "num": 0,
+      "choroba": 0,
+      "grupa_wiekowa": 0,
+      "plec_opis": 0,
+      "typ_bolu_opis": 0,
+      "choroba_opis": 0
+    },
+    "filtry": {
+      "powyzej_60": 216,
+      "cp4": 485,
+      "cp4_odsetek_chorych": 0.786,
+      "chol240_rr140": 86,
+      "chol240_rr140_odsetek_chorych": 0.698,
+      "kobiety_chore": 45
+    },
+    "najstarsi": [
+      {
+        "osrodek": "VA Long Beach",
+        "wiek": 77,
+        "plec": 1,
+        "typ_bolu": 4,
+        "cholesterol": 171.0,
+        "num": 3
+      },
+      {
+        "osrodek": "Cleveland",
+        "wiek": 77,
+        "plec": 1,
+        "typ_bolu": 4,
+        "cholesterol": 304.0,
+        "num": 4
+      },
+      {
+        "osrodek": "VA Long Beach",
+        "wiek": 76,
+        "plec": 1,
+        "typ_bolu": 3,
+        "cholesterol": NaN,
+        "num": 4
+      },
+      {
+        "osrodek": "Cleveland",
+        "wiek": 76,
+        "plec": 0,
+        "typ_bolu": 3,
+        "cholesterol": 197.0,
+        "num": 0
+      },
+      {
+        "osrodek": "VA Long Beach",
+        "wiek": 75,
+        "plec": 1,
+        "typ_bolu": 4,
+        "cholesterol": 225.0,
+        "num": 3
+      },
+      {
+        "osrodek": "VA Long Beach",
+        "wiek": 75,
+        "plec": 1,
+        "typ_bolu": 4,
+        "cholesterol": 203.0,
+        "num": 1
+      },
+      {
+        "osrodek": "VA Long Beach",
+        "wiek": 75,
+        "plec": 1,
+        "typ_bolu": 4,
+        "cholesterol": 310.0,
+        "num": 0
+      },
+      {
+        "osrodek": "VA Long Beach",
+        "wiek": 74,
+        "plec": 1,
+        "typ_bolu": 3,
+        "cholesterol": NaN,
+        "num": 0
+      }
+    ],
+    "agregacja": [
+      {
+        "miara": "mean",
+        "wiek": 53.48,
+        "cholesterol": 247.81,
+        "cisnienie_spocz": 132.26,
+        "tetno_max": 137.3
+      },
+      {
+        "miara": "median",
+        "wiek": 54.0,
+        "cholesterol": 240.0,
+        "cisnienie_spocz": 130.0,
+        "tetno_max": 140.0
+      },
+      {
+        "miara": "min",
+        "wiek": 28.0,
+        "cholesterol": 85.0,
+        "cisnienie_spocz": 80.0,
+        "tetno_max": 60.0
+      },
+      {
+        "miara": "max",
+        "wiek": 77.0,
+        "cholesterol": 603.0,
+        "cisnienie_spocz": 200.0,
+        "tetno_max": 202.0
+      }
+    ],
+    "liczba_chorych": 495,
+    "odsetek_chorych": 55.1,
+    "wg_plci": {
+      "0": 0.239,
+      "1": 0.633
+    },
+    "wg_bolu": [
+      {
+        "typ_bolu": 1,
+        "liczba": 45,
+        "odsetek_chorych": 0.42,
+        "sredni_wiek": 55.04,
+        "srednie_tetno_max": 149.95,
+        "sredni_cholesterol": 231.52
+      },
+      {
+        "typ_bolu": 2,
+        "liczba": 167,
+        "odsetek_chorych": 0.14,
+        "sredni_wiek": 49.16,
+        "srednie_tetno_max": 150.13,
+        "sredni_cholesterol": 244.97
+      },
+      {
+        "typ_bolu": 3,
+        "liczba": 202,
+        "odsetek_chorych": 0.36,
+        "sredni_wiek": 53.34,
+        "srednie_tetno_max": 144.52,
+        "sredni_cholesterol": 239.6
+      },
+      {
+        "typ_bolu": 4,
+        "liczba": 485,
+        "odsetek_chorych": 0.79,
+        "sredni_wiek": 54.88,
+        "srednie_tetno_max": 128.8,
+        "sredni_cholesterol": 254.7
+      }
+    ],
+    "wg_num": [
+      {
+        "num": 0,
+        "liczba": 404,
+        "sredni_wiek": 50.58,
+        "srednie_tetno_max": 148.46,
+        "sredni_oldpeak": 0.42
+      },
+      {
+        "num": 1,
+        "liczba": 191,
+        "sredni_wiek": 54.38,
+        "srednie_tetno_max": 133.68,
+        "sredni_oldpeak": 0.85
+      },
+      {
+        "num": 2,
+        "liczba": 130,
+        "sredni_wiek": 55.88,
+        "srednie_tetno_max": 126.98,
+        "sredni_oldpeak": 1.25
+      },
+      {
+        "num": 3,
+        "liczba": 132,
+        "sredni_wiek": 57.84,
+        "srednie_tetno_max": 121.36,
+        "sredni_oldpeak": 1.55
+      },
+      {
+        "num": 4,
+        "liczba": 42,
+        "sredni_wiek": 56.12,
+        "srednie_tetno_max": 125.35,
+        "sredni_oldpeak": 2.11
+      }
+    ],
+    "wg_osrodka": [
+      {
+        "osrodek": "Cleveland",
+        "liczba": 282,
+        "odsetek_chorych": 0.443
+      },
+      {
+        "osrodek": "Hungarian",
+        "liczba": 294,
+        "odsetek_chorych": 0.361
+      },
+      {
+        "osrodek": "Switzerland",
+        "liczba": 123,
+        "odsetek_chorych": 0.935
+      },
+      {
+        "osrodek": "VA Long Beach",
+        "liczba": 200,
+        "odsetek_chorych": 0.745
+      }
+    ],
+    "describe": [
+      {
+        "zmienna": "wiek",
+        "count": 899.0,
+        "mean": 53.48,
+        "std": 9.44,
+        "min": 28.0,
+        "25%": 47.0,
+        "50%": 54.0,
+        "75%": 60.0,
+        "max": 77.0
+      },
+      {
+        "zmienna": "plec",
+        "count": 899.0,
+        "mean": 0.79,
+        "std": 0.41,
+        "min": 0.0,
+        "25%": 1.0,
+        "50%": 1.0,
+        "75%": 1.0,
+        "max": 1.0
+      },
+      {
+        "zmienna": "typ_bolu",
+        "count": 899.0,
+        "mean": 3.25,
+        "std": 0.93,
+        "min": 1.0,
+        "25%": 3.0,
+        "50%": 4.0,
+        "75%": 4.0,
+        "max": 4.0
+      },
+      {
+        "zmienna": "cisnienie_spocz",
+        "count": 839.0,
+        "mean": 132.26,
+        "std": 18.61,
+        "min": 80.0,
+        "25%": 120.0,
+        "50%": 130.0,
+        "75%": 140.0,
+        "max": 200.0
+      },
+      {
+        "zmienna": "cholesterol",
+        "count": 697.0,
+        "mean": 247.81,
+        "std": 58.53,
+        "min": 85.0,
+        "25%": 211.0,
+        "50%": 240.0,
+        "75%": 277.0,
+        "max": 603.0
+      },
+      {
+        "zmienna": "cukier_na_czczo",
+        "count": 809.0,
+        "mean": 0.17,
+        "std": 0.37,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.0,
+        "75%": 0.0,
+        "max": 1.0
+      },
+      {
+        "zmienna": "tetno_max",
+        "count": 844.0,
+        "mean": 137.3,
+        "std": 25.97,
+        "min": 60.0,
+        "25%": 120.0,
+        "50%": 140.0,
+        "75%": 157.0,
+        "max": 202.0
+      },
+      {
+        "zmienna": "dlawica_wysilkowa",
+        "count": 844.0,
+        "mean": 0.39,
+        "std": 0.49,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.0,
+        "75%": 1.0,
+        "max": 1.0
+      },
+      {
+        "zmienna": "oldpeak",
+        "count": 837.0,
+        "mean": 0.87,
+        "std": 1.08,
+        "min": -2.6,
+        "25%": 0.0,
+        "50%": 0.5,
+        "75%": 1.5,
+        "max": 6.2
+      },
+      {
+        "zmienna": "num",
+        "count": 899.0,
+        "mean": 1.13,
+        "std": 1.26,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 1.0,
+        "75%": 2.0,
+        "max": 4.0
+      },
+      {
+        "zmienna": "choroba",
+        "count": 899.0,
+        "mean": 0.55,
+        "std": 0.5,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 1.0,
+        "75%": 1.0,
+        "max": 1.0
+      }
+    ],
+    "chol_odstajace": {
+      "liczba": 23,
+      "min": 85.0,
+      "max": 603.0
+    },
+    "kor_choroba": {
+      "typ_bolu": 0.469,
+      "dlawica_wysilkowa": 0.464,
+      "tetno_max": -0.393,
+      "oldpeak": 0.382,
+      "plec": 0.322,
+      "wiek": 0.277,
+      "cukier_na_czczo": 0.14,
+      "cholesterol": 0.131,
+      "cisnienie_spocz": 0.113
+    },
+    "najsilniejsze_pary": {
+      "typ_bolu–dlawica_wysilkowa": 0.414,
+      "dlawica_wysilkowa–oldpeak": 0.397,
+      "wiek–tetno_max": -0.368,
+      "tetno_max–dlawica_wysilkowa": -0.355,
+      "typ_bolu–tetno_max": -0.344
+    },
+    "numpy": {
+      "chol_mean": 247.8077474892396,
+      "chol_std_pop": 58.48773600327219,
+      "chol_median": 240.0,
+      "chol_p75": 277.0,
+      "chol_poziom": {
+        "Norma": 350,
+        "Wysoki": 347,
+        "Brak": 202
+      },
+      "tetno_proc_mean": 82.20450236966823,
+      "thalach_chorzy": 127.97826086956522,
+      "thalach_zdrowi": 148.46354166666666,
+      "chorzy_chol_wysoki": 0.542,
+      "chorzy_chol_norma": 0.411
+    }
+  },
+  "zadanie5": {
+    "tabele": {
+      "Klienci": 12,
+      "Produkty": 16,
+      "Zamowienia": 24,
+      "Szczegoly_Zamowienia": 47,
+      "Platnosci": 21
+    },
+    "bledy_kluczy_obcych": 0,
+    "plik_sql": "sklep_internetowy.sql",
+    "erd": "erd_sklep_internetowy.png",
+    "zapytania": [
+      {
+        "nr": 1,
+        "czesc": "II",
+        "polecenie": "SELECT",
+        "zadanie": "Wyświetl wszystkich klientów.",
+        "sql": "SELECT *\nFROM Klienci;",
+        "kolumny": [
+          "id_klienta",
+          "imie",
+          "nazwisko",
+          "miasto",
+          "email"
+        ],
+        "wiersze": [
+          [
+            1,
+            "Anna",
+            "Kowalska",
+            "Lublin",
+            "anna.kowalska@example.com"
+          ],
+          [
+            2,
+            "Piotr",
+            "Nowak",
+            "Warszawa",
+            "piotr.nowak@example.com"
+          ],
+          [
+            3,
+            "Katarzyna",
+            "Wiśniewska",
+            "Kraków",
+            "katarzyna.wisniewska@example.com"
+          ],
+          [
+            4,
+            "Michał",
+            "Wójcik",
+            "Lublin",
+            "michal.wojcik@example.com"
+          ],
+          [
+            5,
+            "Agnieszka",
+            "Kamińska",
+            "Gdańsk",
+            "agnieszka.kaminska@example.com"
+          ],
+          [
+            6,
+            "Tomasz",
+            "Lewandowski",
+            "Wrocław",
+            "tomasz.lewandowski@example.com"
+          ],
+          [
+            7,
+            "Magdalena",
+            "Zielińska",
+            "Poznań",
+            "magdalena.zielinska@example.com"
+          ],
+          [
+            8,
+            "Paweł",
+            "Szymański",
+            "Lublin",
+            "pawel.szymanski@example.com"
+          ],
+          [
+            9,
+            "Joanna",
+            "Woźniak",
+            "Łódź",
+            "joanna.wozniak@example.com"
+          ],
+          [
+            10,
+            "Krzysztof",
+            "Dąbrowski",
+            "Warszawa",
+            "krzysztof.dabrowski@example.com"
+          ],
+          [
+            11,
+            "Ewa",
+            "Kozłowska",
+            "Kraków",
+            "ewa.kozlowska@example.com"
+          ],
+          [
+            12,
+            "Marcin",
+            "Jankowski",
+            "Gdańsk",
+            "marcin.jankowski@example.com"
+          ]
+        ],
+        "liczba_wierszy": 12
+      },
+      {
+        "nr": 2,
+        "czesc": "II",
+        "polecenie": "WHERE",
+        "zadanie": "Wyświetl produkty, których cena przekracza 100 zł.",
+        "sql": "SELECT id_produktu, nazwa, kategoria, cena\nFROM Produkty\nWHERE cena > 100;",
+        "kolumny": [
+          "id_produktu",
+          "nazwa",
+          "kategoria",
+          "cena"
+        ],
+        "wiersze": [
+          [
+            1,
+            "Smartfon Nova 200",
+            "Elektronika",
+            1899
+          ],
+          [
+            2,
+            "Laptop ProBook 15",
+            "Elektronika",
+            3499
+          ],
+          [
+            3,
+            "Słuchawki bezprzewodowe",
+            "Elektronika",
+            249
+          ],
+          [
+            4,
+            "Smartwatch Fit",
+            "Elektronika",
+            499
+          ],
+          [
+            5,
+            "Powerbank 20000 mAh",
+            "Elektronika",
+            129
+          ],
+          [
+            6,
+            "Klawiatura mechaniczna",
+            "Akcesoria",
+            229
+          ],
+          [
+            10,
+            "Plecak na laptopa",
+            "Akcesoria",
+            149
+          ],
+          [
+            11,
+            "Ekspres do kawy",
+            "AGD",
+            899
+          ],
+          [
+            12,
+            "Czajnik elektryczny",
+            "AGD",
+            119
+          ],
+          [
+            13,
+            "Blender ręczny",
+            "AGD",
+            159
+          ],
+          [
+            16,
+            "Gra planszowa Podróże",
+            "Gry",
+            129
+          ]
+        ],
+        "liczba_wierszy": 11
+      },
+      {
+        "nr": 3,
+        "czesc": "II",
+        "polecenie": "ORDER BY",
+        "zadanie": "Wyświetl produkty od najdroższego do najtańszego.",
+        "sql": "SELECT nazwa, kategoria, cena\nFROM Produkty\nORDER BY cena DESC;",
+        "kolumny": [
+          "nazwa",
+          "kategoria",
+          "cena"
+        ],
+        "wiersze": [
+          [
+            "Laptop ProBook 15",
+            "Elektronika",
+            3499
+          ],
+          [
+            "Smartfon Nova 200",
+            "Elektronika",
+            1899
+          ],
+          [
+            "Ekspres do kawy",
+            "AGD",
+            899
+          ],
+          [
+            "Smartwatch Fit",
+            "Elektronika",
+            499
+          ],
+          [
+            "Słuchawki bezprzewodowe",
+            "Elektronika",
+            249
+          ],
+          [
+            "Klawiatura mechaniczna",
+            "Akcesoria",
+            229
+          ],
+          [
+            "Blender ręczny",
+            "AGD",
+            159
+          ],
+          [
+            "Plecak na laptopa",
+            "Akcesoria",
+            149
+          ],
+          [
+            "Powerbank 20000 mAh",
+            "Elektronika",
+            129
+          ],
+          [
+            "Gra planszowa Podróże",
+            "Gry",
+            129
+          ],
+          [
+            "Czajnik elektryczny",
+            "AGD",
+            119
+          ],
+          [
+            "Mysz bezprzewodowa",
+            "Akcesoria",
+            79
+          ]
+        ],
+        "liczba_wierszy": 16
+      },
+      {
+        "nr": 4,
+        "czesc": "II",
+        "polecenie": "GROUP BY",
+        "zadanie": "Oblicz liczbę produktów w każdej kategorii.",
+        "sql": "SELECT kategoria, COUNT(*) AS liczba_produktow\nFROM Produkty\nGROUP BY kategoria\nORDER BY liczba_produktow DESC, kategoria;",
+        "kolumny": [
+          "kategoria",
+          "liczba_produktow"
+        ],
+        "wiersze": [
+          [
+            "Akcesoria",
+            5
+          ],
+          [
+            "Elektronika",
+            5
+          ],
+          [
+            "AGD",
+            3
+          ],
+          [
+            "Książki",
+            2
+          ],
+          [
+            "Gry",
+            1
+          ]
+        ],
+        "liczba_wierszy": 5
+      },
+      {
+        "nr": 5,
+        "czesc": "II",
+        "polecenie": "HAVING",
+        "zadanie": "Wyświetl kategorie, w których znajduje się więcej niż 3 produkty.",
+        "sql": "SELECT kategoria, COUNT(*) AS liczba_produktow\nFROM Produkty\nGROUP BY kategoria\nHAVING COUNT(*) > 3;",
+        "kolumny": [
+          "kategoria",
+          "liczba_produktow"
+        ],
+        "wiersze": [
+          [
+            "Akcesoria",
+            5
+          ],
+          [
+            "Elektronika",
+            5
+          ]
+        ],
+        "liczba_wierszy": 2
+      },
+      {
+        "nr": 6,
+        "czesc": "II",
+        "polecenie": "COUNT",
+        "zadanie": "Oblicz liczbę wszystkich zamówień.",
+        "sql": "SELECT COUNT(*) AS liczba_zamowien\nFROM Zamowienia;",
+        "kolumny": [
+          "liczba_zamowien"
+        ],
+        "wiersze": [
+          [
+            24
+          ]
+        ],
+        "liczba_wierszy": 1
+      },
+      {
+        "nr": 7,
+        "czesc": "II",
+        "polecenie": "AVG",
+        "zadanie": "Oblicz średnią wartość cen produktów.",
+        "sql": "SELECT ROUND(AVG(cena), 2) AS srednia_cena\nFROM Produkty;",
+        "kolumny": [
+          "srednia_cena"
+        ],
+        "wiersze": [
+          [
+            514.63
+          ]
+        ],
+        "liczba_wierszy": 1
+      },
+      {
+        "nr": 8,
+        "czesc": "II",
+        "polecenie": "SUM",
+        "zadanie": "Oblicz całkowitą wartość sprzedaży.",
+        "sql": "SELECT ROUND(SUM(ilosc * cena_sprzedazy), 2) AS wartosc_sprzedazy\nFROM Szczegoly_Zamowienia;",
+        "kolumny": [
+          "wartosc_sprzedazy"
+        ],
+        "wiersze": [
+          [
+            21124.0
+          ]
+        ],
+        "liczba_wierszy": 1
+      },
+      {
+        "nr": 9,
+        "czesc": "II",
+        "polecenie": "MIN / MAX",
+        "zadanie": "Znajdź najtańszy i najdroższy produkt.",
+        "sql": "SELECT 'najtańszy' AS rodzaj, nazwa, cena\nFROM Produkty\nWHERE cena = (SELECT MIN(cena) FROM Produkty)\nUNION ALL\nSELECT 'najdroższy', nazwa, cena\nFROM Produkty\nWHERE cena = (SELECT MAX(cena) FROM Produkty);",
+        "kolumny": [
+          "rodzaj",
+          "nazwa",
+          "cena"
+        ],
+        "wiersze": [
+          [
+            "najtańszy",
+            "Kabel USB-C 2 m",
+            29
+          ],
+          [
+            "najdroższy",
+            "Laptop ProBook 15",
+            3499
+          ]
+        ],
+        "liczba_wierszy": 2
+      },
+      {
+        "nr": 10,
+        "czesc": "II",
+        "polecenie": "JOIN",
+        "zadanie": "Wyświetl imię i nazwisko klienta oraz numer i datę jego zamówienia.",
+        "sql": "SELECT k.imie, k.nazwisko, z.id_zamowienia, z.data_zamowienia\nFROM Klienci AS k\nJOIN Zamowienia AS z ON z.id_klienta = k.id_klienta\nORDER BY z.data_zamowienia, z.id_zamowienia;",
+        "kolumny": [
+          "imie",
+          "nazwisko",
+          "id_zamowienia",
+          "data_zamowienia"
+        ],
+        "wiersze": [
+          [
+            "Anna",
+            "Kowalska",
+            1,
+            "2026-09-03"
+          ],
+          [
+            "Piotr",
+            "Nowak",
+            2,
+            "2026-09-05"
+          ],
+          [
+            "Katarzyna",
+            "Wiśniewska",
+            3,
+            "2026-09-09"
+          ],
+          [
+            "Michał",
+            "Wójcik",
+            4,
+            "2026-09-14"
+          ],
+          [
+            "Anna",
+            "Kowalska",
+            5,
+            "2026-09-18"
+          ],
+          [
+            "Agnieszka",
+            "Kamińska",
+            6,
+            "2026-09-22"
+          ],
+          [
+            "Tomasz",
+            "Lewandowski",
+            7,
+            "2026-09-27"
+          ],
+          [
+            "Piotr",
+            "Nowak",
+            8,
+            "2026-10-02"
+          ],
+          [
+            "Magdalena",
+            "Zielińska",
+            9,
+            "2026-10-06"
+          ],
+          [
+            "Anna",
+            "Kowalska",
+            10,
+            "2026-10-11"
+          ],
+          [
+            "Paweł",
+            "Szymański",
+            11,
+            "2026-10-15"
+          ],
+          [
+            "Michał",
+            "Wójcik",
+            12,
+            "2026-10-19"
+          ]
+        ],
+        "liczba_wierszy": 24
+      },
+      {
+        "nr": 11,
+        "czesc": "III",
+        "polecenie": "GROUP BY + HAVING + JOIN",
+        "zadanie": "Wyświetl klientów, którzy złożyli więcej niż 2 zamówienia.",
+        "sql": "SELECT k.id_klienta, k.imie, k.nazwisko, COUNT(*) AS liczba_zamowien\nFROM Klienci AS k\nJOIN Zamowienia AS z ON z.id_klienta = k.id_klienta\nGROUP BY k.id_klienta, k.imie, k.nazwisko\nHAVING COUNT(*) > 2\nORDER BY liczba_zamowien DESC, k.nazwisko;",
+        "kolumny": [
+          "id_klienta",
+          "imie",
+          "nazwisko",
+          "liczba_zamowien"
+        ],
+        "wiersze": [
+          [
+            1,
+            "Anna",
+            "Kowalska",
+            4
+          ],
+          [
+            6,
+            "Tomasz",
+            "Lewandowski",
+            3
+          ],
+          [
+            2,
+            "Piotr",
+            "Nowak",
+            3
+          ],
+          [
+            4,
+            "Michał",
+            "Wójcik",
+            3
+          ]
+        ],
+        "liczba_wierszy": 4
+      },
+      {
+        "nr": 12,
+        "czesc": "III",
+        "polecenie": "SUM + GROUP BY + LIMIT",
+        "zadanie": "Wyświetl trzy najczęściej kupowane produkty.",
+        "sql": "SELECT p.id_produktu, p.nazwa, SUM(s.ilosc) AS sprzedane_sztuki\nFROM Produkty AS p\nJOIN Szczegoly_Zamowienia AS s ON s.id_produktu = p.id_produktu\nGROUP BY p.id_produktu, p.nazwa\nORDER BY sprzedane_sztuki DESC, p.nazwa\nLIMIT 3;",
+        "kolumny": [
+          "id_produktu",
+          "nazwa",
+          "sprzedane_sztuki"
+        ],
+        "wiersze": [
+          [
+            9,
+            "Kabel USB-C 2 m",
+            12
+          ],
+          [
+            3,
+            "Słuchawki bezprzewodowe",
+            7
+          ],
+          [
+            7,
+            "Mysz bezprzewodowa",
+            6
+          ]
+        ],
+        "liczba_wierszy": 3
+      },
+      {
+        "nr": 13,
+        "czesc": "III",
+        "polecenie": "JOIN 3 tabel + SUM",
+        "zadanie": "Wyświetl całkowitą wartość zamówień dla każdego klienta, posortowaną malejąco.",
+        "sql": "SELECT k.imie, k.nazwisko, ROUND(SUM(s.ilosc * s.cena_sprzedazy), 2) AS wartosc_zamowien\nFROM Klienci AS k\nJOIN Zamowienia AS z ON z.id_klienta = k.id_klienta\nJOIN Szczegoly_Zamowienia AS s ON s.id_zamowienia = z.id_zamowienia\nGROUP BY k.id_klienta, k.imie, k.nazwisko\nORDER BY wartosc_zamowien DESC;",
+        "kolumny": [
+          "imie",
+          "nazwisko",
+          "wartosc_zamowien"
+        ],
+        "wiersze": [
+          [
+            "Tomasz",
+            "Lewandowski",
+            5700.0
+          ],
+          [
+            "Anna",
+            "Kowalska",
+            4238.0
+          ],
+          [
+            "Krzysztof",
+            "Dąbrowski",
+            3299.0
+          ],
+          [
+            "Joanna",
+            "Woźniak",
+            2236.0
+          ],
+          [
+            "Michał",
+            "Wójcik",
+            1861.0
+          ],
+          [
+            "Piotr",
+            "Nowak",
+            1030.0
+          ],
+          [
+            "Magdalena",
+            "Zielińska",
+            954.0
+          ],
+          [
+            "Katarzyna",
+            "Wiśniewska",
+            685.0
+          ],
+          [
+            "Agnieszka",
+            "Kamińska",
+            496.0
+          ],
+          [
+            "Paweł",
+            "Szymański",
+            437.0
+          ],
+          [
+            "Ewa",
+            "Kozłowska",
+            188.0
+          ]
+        ],
+        "liczba_wierszy": 11
+      }
+    ]
+  },
+  "n_rekordow": 303,
+  "n_kolumn": 14,
+  "typy": [
+    {
+      "kolumna": "age",
+      "typ": "Int64",
+      "unikalne": "41",
+      "braki": "0",
+      "min": "29.0",
+      "max": "77.0"
+    },
+    {
+      "kolumna": "sex",
+      "typ": "Int64",
+      "unikalne": "2",
+      "braki": "0",
+      "min": "0.0",
+      "max": "1.0"
+    },
+    {
+      "kolumna": "cp",
+      "typ": "Int64",
+      "unikalne": "4",
+      "braki": "0",
+      "min": "1.0",
+      "max": "4.0"
+    },
+    {
+      "kolumna": "trestbps",
+      "typ": "Int64",
+      "unikalne": "50",
+      "braki": "0",
+      "min": "94.0",
+      "max": "200.0"
+    },
+    {
+      "kolumna": "chol",
+      "typ": "Int64",
+      "unikalne": "152",
+      "braki": "0",
+      "min": "126.0",
+      "max": "564.0"
+    },
+    {
+      "kolumna": "fbs",
+      "typ": "Int64",
+      "unikalne": "2",
+      "braki": "0",
+      "min": "0.0",
+      "max": "1.0"
+    },
+    {
+      "kolumna": "restecg",
+      "typ": "Int64",
+      "unikalne": "3",
+      "braki": "0",
+      "min": "0.0",
+      "max": "2.0"
+    },
+    {
+      "kolumna": "thalach",
+      "typ": "Int64",
+      "unikalne": "91",
+      "braki": "0",
+      "min": "71.0",
+      "max": "202.0"
+    },
+    {
+      "kolumna": "exang",
+      "typ": "Int64",
+      "unikalne": "2",
+      "braki": "0",
+      "min": "0.0",
+      "max": "1.0"
+    },
+    {
+      "kolumna": "oldpeak",
+      "typ": "float64",
+      "unikalne": "40",
+      "braki": "0",
+      "min": "0.0",
+      "max": "6.2"
+    },
+    {
+      "kolumna": "slope",
+      "typ": "Int64",
+      "unikalne": "3",
+      "braki": "0",
+      "min": "1.0",
+      "max": "3.0"
+    },
+    {
+      "kolumna": "ca",
+      "typ": "Int64",
+      "unikalne": "4",
+      "braki": "4",
+      "min": "0.0",
+      "max": "3.0"
+    },
+    {
+      "kolumna": "thal",
+      "typ": "Int64",
+      "unikalne": "3",
+      "braki": "2",
+      "min": "3.0",
+      "max": "7.0"
+    },
+    {
+      "kolumna": "num",
+      "typ": "Int64",
+      "unikalne": "5",
+      "braki": "0",
+      "min": "0.0",
+      "max": "4.0"
+    }
+  ],
+  "braki": {
+    "ca": 4,
+    "thal": 2
+  },
+  "rekordy_z_brakami": 6,
+  "imputacja": {
+    "ca": 0,
+    "thal": 3
+  },
+  "braki_po": 0,
+  "duplikaty": 0,
+  "odstajace": [
+    {
+      "zmienna": "wiek",
+      "dolna_granica": 28.5,
+      "gorna_granica": 80.5,
+      "liczba_odstajacych": 0,
+      "odsetek_%": 0.0,
+      "min_odstajacej": null,
+      "max_odstajacej": null
+    },
+    {
+      "zmienna": "cisnienie_spocz",
+      "dolna_granica": 90.0,
+      "gorna_granica": 170.0,
+      "liczba_odstajacych": 9,
+      "odsetek_%": 3.0,
+      "min_odstajacej": 172,
+      "max_odstajacej": 200
+    },
+    {
+      "zmienna": "cholesterol",
+      "dolna_granica": 115.0,
+      "gorna_granica": 371.0,
+      "liczba_odstajacych": 5,
+      "odsetek_%": 1.7,
+      "min_odstajacej": 394,
+      "max_odstajacej": 564
+    },
+    {
+      "zmienna": "tetno_max",
+      "dolna_granica": 84.8,
+      "gorna_granica": 214.8,
+      "liczba_odstajacych": 1,
+      "odsetek_%": 0.3,
+      "min_odstajacej": 71,
+      "max_odstajacej": 71
+    },
+    {
+      "zmienna": "oldpeak",
+      "dolna_granica": -2.4,
+      "gorna_granica": 4.0,
+      "liczba_odstajacych": 5,
+      "odsetek_%": 1.7,
+      "min_odstajacej": 4.2,
+      "max_odstajacej": 6.2
+    }
+  ],
+  "df_final_shape": [
+    303,
+    19
+  ],
+  "rozklad_num": {
+    "0": 164,
+    "1": 55,
+    "2": 36,
+    "3": 35,
+    "4": 13
+  },
+  "rozklad_choroba": {
+    "0": 164,
+    "1": 139
+  },
+  "rozklad_plec": {
+    "Mężczyzna": 206,
+    "Kobieta": 97
+  },
+  "wiek_min": 29,
+  "wiek_max": 77,
+  "profil": {
+    "zrodlo": {
+      "nazwa": "Heart Disease (część Cleveland)",
+      "repozytorium": "UCI Machine Learning Repository, ID 45",
+      "url": "https://archive.ics.uci.edu/dataset/45/heart+disease",
+      "autorzy": "Andras Janosi, William Steinbrunn, Matthias Pfisterer, Robert Detrano",
+      "licencja": "CC BY 4.0",
+      "plik": "processed.cleveland.data"
+    },
+    "cel": "Zbadanie czynników związanych z występowaniem choroby serca (ze szczególnym uwzględnieniem różnic między kobietami i mężczyznami w grupach wiekowych) oraz zbudowanie edukacyjnego modelu klasyfikacyjnego.",
+    "rekordy": 303,
+    "kolumny_liczba": 14,
+    "kolumny": [
+      "age",
+      "sex",
+      "cp",
+      "trestbps",
+      "chol",
+      "fbs",
+      "restecg",
+      "thalach",
+      "exang",
+      "oldpeak",
+      "slope",
+      "ca",
+      "thal",
+      "num"
+    ],
+    "rozklad_num": {
+      "0": 164,
+      "1": 55,
+      "2": 36,
+      "3": 35,
+      "4": 13
+    },
+    "rozklad_plec": {
+      "Mężczyzna": 206,
+      "Kobieta": 97
+    },
+    "wiek": {
+      "min": 29,
+      "max": 77,
+      "srednia": 54.4
+    },
+    "pytania_badawcze": [
+      "Czy płeć i wiek pacjenta wiążą się z częstszym występowaniem choroby serca?",
+      "Czy różnica w częstości choroby między kobietami i mężczyznami utrzymuje się w każdej grupie wiekowej?",
+      "Czy pacjenci z chorobą serca mają wyższe ciśnienie spoczynkowe i cholesterol niż pacjenci bez choroby?",
+      "Które zmienne najsilniej wiążą się ze zmienną docelową?",
+      "Z jaką dokładnością model uczenia maszynowego klasyfikuje przypadki?"
+    ]
+  },
+  "filtry": {
+    "mezczyzni_55plus_chorzy": 72,
+    "chol240_rr140": 52,
+    "kobiety_60plus": 39,
+    "bezobjawowi_chorzy": 105
+  },
+  "top_chol": [
+    {
+      "wiek": 67,
+      "plec_opis": "Kobieta",
+      "cholesterol": 564,
+      "cisnienie_spocz": 115,
+      "choroba_opis": "Brak choroby"
+    },
+    {
+      "wiek": 65,
+      "plec_opis": "Kobieta",
+      "cholesterol": 417,
+      "cisnienie_spocz": 140,
+      "choroba_opis": "Brak choroby"
+    },
+    {
+      "wiek": 56,
+      "plec_opis": "Kobieta",
+      "cholesterol": 409,
+      "cisnienie_spocz": 134,
+      "choroba_opis": "Choroba serca"
+    },
+    {
+      "wiek": 63,
+      "plec_opis": "Kobieta",
+      "cholesterol": 407,
+      "cisnienie_spocz": 150,
+      "choroba_opis": "Choroba serca"
+    },
+    {
+      "wiek": 62,
+      "plec_opis": "Kobieta",
+      "cholesterol": 394,
+      "cisnienie_spocz": 140,
+      "choroba_opis": "Brak choroby"
+    }
+  ],
+  "najmlodsi_chorzy": [
+    {
+      "wiek": 35,
+      "plec_opis": "Mężczyzna",
+      "cholesterol": 282,
+      "num": 1
+    },
+    {
+      "wiek": 35,
+      "plec_opis": "Mężczyzna",
+      "cholesterol": 198,
+      "num": 1
+    },
+    {
+      "wiek": 38,
+      "plec_opis": "Mężczyzna",
+      "cholesterol": 231,
+      "num": 4
+    },
+    {
+      "wiek": 39,
+      "plec_opis": "Mężczyzna",
+      "cholesterol": 219,
+      "num": 3
+    },
+    {
+      "wiek": 40,
+      "plec_opis": "Mężczyzna",
+      "cholesterol": 223,
+      "num": 1
+    }
+  ],
+  "tab_plec": [
+    {
+      "plec_opis": "Kobieta",
+      "liczba": 97,
+      "chorzy": 25,
+      "odsetek_chorych": 25.8,
+      "sr_wiek": 55.7,
+      "sr_cisnienie": 133.3,
+      "sr_cholesterol": 261.8,
+      "sr_tetno_max": 151.2
+    },
+    {
+      "plec_opis": "Mężczyzna",
+      "liczba": 206,
+      "chorzy": 114,
+      "odsetek_chorych": 55.3,
+      "sr_wiek": 53.8,
+      "sr_cisnienie": 130.9,
+      "sr_cholesterol": 239.6,
+      "sr_tetno_max": 148.8
+    }
+  ],
+  "tab_wiek": [
+    {
+      "grupa_wiekowa": "do 44",
+      "liczba": 55,
+      "chorzy": 14,
+      "odsetek_chorych": 25.5,
+      "sr_wiek": 40.7,
+      "sr_cisnienie": 123.9,
+      "sr_cholesterol": 228.0,
+      "sr_tetno_max": 165.0
+    },
+    {
+      "grupa_wiekowa": "45–54",
+      "liczba": 88,
+      "chorzy": 30,
+      "odsetek_chorych": 34.1,
+      "sr_wiek": 50.3,
+      "sr_cisnienie": 127.4,
+      "sr_cholesterol": 242.1,
+      "sr_tetno_max": 152.9
+    },
+    {
+      "grupa_wiekowa": "55–64",
+      "liczba": 119,
+      "chorzy": 75,
+      "odsetek_chorych": 63.0,
+      "sr_wiek": 59.2,
+      "sr_cisnienie": 136.4,
+      "sr_cholesterol": 253.7,
+      "sr_tetno_max": 144.1
+    },
+    {
+      "grupa_wiekowa": "65+",
+      "liczba": 41,
+      "chorzy": 20,
+      "odsetek_chorych": 48.8,
+      "sr_wiek": 67.9,
+      "sr_cisnienie": 137.7,
+      "sr_cholesterol": 261.2,
+      "sr_tetno_max": 137.8
+    }
+  ],
+  "tab_plec_wiek": [
+    {
+      "plec_opis": "Kobieta",
+      "grupa_wiekowa": "do 44",
+      "liczba": 15,
+      "chorzy": 1,
+      "odsetek_chorych": 6.7,
+      "sr_wiek": 40.4,
+      "sr_cisnienie": 118.9,
+      "sr_cholesterol": 227.6,
+      "sr_tetno_max": 164.7
+    },
+    {
+      "plec_opis": "Kobieta",
+      "grupa_wiekowa": "45–54",
+      "liczba": 25,
+      "chorzy": 1,
+      "odsetek_chorych": 4.0,
+      "sr_wiek": 50.2,
+      "sr_cisnienie": 128.2,
+      "sr_cholesterol": 245.4,
+      "sr_tetno_max": 155.4
+    },
+    {
+      "plec_opis": "Kobieta",
+      "grupa_wiekowa": "55–64",
+      "liczba": 40,
+      "chorzy": 21,
+      "odsetek_chorych": 52.5,
+      "sr_wiek": 59.6,
+      "sr_cisnienie": 139.8,
+      "sr_cholesterol": 278.6,
+      "sr_tetno_max": 147.9
+    },
+    {
+      "plec_opis": "Kobieta",
+      "grupa_wiekowa": "65+",
+      "liczba": 17,
+      "chorzy": 2,
+      "odsetek_chorych": 11.8,
+      "sr_wiek": 68.2,
+      "sr_cisnienie": 138.5,
+      "sr_cholesterol": 276.4,
+      "sr_tetno_max": 140.9
+    },
+    {
+      "plec_opis": "Mężczyzna",
+      "grupa_wiekowa": "do 44",
+      "liczba": 40,
+      "chorzy": 13,
+      "odsetek_chorych": 32.5,
+      "sr_wiek": 40.8,
+      "sr_cisnienie": 125.8,
+      "sr_cholesterol": 228.2,
+      "sr_tetno_max": 165.1
+    },
+    {
+      "plec_opis": "Mężczyzna",
+      "grupa_wiekowa": "45–54",
+      "liczba": 63,
+      "chorzy": 29,
+      "odsetek_chorych": 46.0,
+      "sr_wiek": 50.3,
+      "sr_cisnienie": 127.0,
+      "sr_cholesterol": 240.8,
+      "sr_tetno_max": 151.9
+    },
+    {
+      "plec_opis": "Mężczyzna",
+      "grupa_wiekowa": "55–64",
+      "liczba": 79,
+      "chorzy": 54,
+      "odsetek_chorych": 68.4,
+      "sr_wiek": 59.0,
+      "sr_cisnienie": 134.7,
+      "sr_cholesterol": 241.2,
+      "sr_tetno_max": 142.2
+    },
+    {
+      "plec_opis": "Mężczyzna",
+      "grupa_wiekowa": "65+",
+      "liczba": 24,
+      "chorzy": 18,
+      "odsetek_chorych": 75.0,
+      "sr_wiek": 67.7,
+      "sr_cisnienie": 137.1,
+      "sr_cholesterol": 250.5,
+      "sr_tetno_max": 135.7
+    }
+  ],
+  "opis_statystyczny": [
+    {
+      "zmienna": "wiek",
+      "mean": 54.44,
+      "median": 56.0,
+      "std": 9.04,
+      "min": 29.0,
+      "max": 77.0,
+      "sum": 16495.0
+    },
+    {
+      "zmienna": "cisnienie_spocz",
+      "mean": 131.69,
+      "median": 130.0,
+      "std": 17.6,
+      "min": 94.0,
+      "max": 200.0,
+      "sum": 39902.0
+    },
+    {
+      "zmienna": "cholesterol",
+      "mean": 246.69,
+      "median": 241.0,
+      "std": 51.78,
+      "min": 126.0,
+      "max": 564.0,
+      "sum": 74748.0
+    },
+    {
+      "zmienna": "tetno_max",
+      "mean": 149.61,
+      "median": 153.0,
+      "std": 22.88,
+      "min": 71.0,
+      "max": 202.0,
+      "sum": 45331.0
+    },
+    {
+      "zmienna": "oldpeak",
+      "mean": 1.04,
+      "median": 0.8,
+      "std": 1.16,
+      "min": 0.0,
+      "max": 6.2,
+      "sum": 315.0
+    }
+  ],
+  "wg_choroby": {
+    "Brak choroby": {
+      "wiek": {
+        "mean": 52.6,
+        "median": 52.0,
+        "std": 9.5
+      },
+      "cisnienie_spocz": {
+        "mean": 129.3,
+        "median": 130.0,
+        "std": 16.2
+      },
+      "cholesterol": {
+        "mean": 242.6,
+        "median": 234.5,
+        "std": 53.5
+      },
+      "tetno_max": {
+        "mean": 158.4,
+        "median": 161.0,
+        "std": 19.2
+      },
+      "oldpeak": {
+        "mean": 0.6,
+        "median": 0.2,
+        "std": 0.8
+      }
+    },
+    "Choroba serca": {
+      "wiek": {
+        "mean": 56.6,
+        "median": 58.0,
+        "std": 7.9
+      },
+      "cisnienie_spocz": {
+        "mean": 134.6,
+        "median": 130.0,
+        "std": 18.8
+      },
+      "cholesterol": {
+        "mean": 251.5,
+        "median": 249.0,
+        "std": 49.5
+      },
+      "tetno_max": {
+        "mean": 139.3,
+        "median": 142.0,
+        "std": 22.6
+      },
+      "oldpeak": {
+        "mean": 1.6,
+        "median": 1.4,
+        "std": 1.3
+      }
+    }
+  },
+  "kategorie": {
+    "typ_bolu_opis": [
+      {
+        "typ_bolu_opis": "bezobjawowy",
+        "liczba": "144",
+        "odsetek_chorych": "72.9"
+      },
+      {
+        "typ_bolu_opis": "ból niedławicowy",
+        "liczba": "86",
+        "odsetek_chorych": "20.9"
+      },
+      {
+        "typ_bolu_opis": "nietypowa dławica",
+        "liczba": "50",
+        "odsetek_chorych": "18.0"
+      },
+      {
+        "typ_bolu_opis": "typowa dławica",
+        "liczba": "23",
+        "odsetek_chorych": "30.4"
+      }
+    ],
+    "nachylenie_st": [
+      {
+        "nachylenie_st": "1",
+        "liczba": "142",
+        "odsetek_chorych": "25.4"
+      },
+      {
+        "nachylenie_st": "2",
+        "liczba": "140",
+        "odsetek_chorych": "65.0"
+      },
+      {
+        "nachylenie_st": "3",
+        "liczba": "21",
+        "odsetek_chorych": "57.1"
+      }
+    ],
+    "ekg_spocz": [
+      {
+        "ekg_spocz": "0",
+        "liczba": "151",
+        "odsetek_chorych": "37.1"
+      },
+      {
+        "ekg_spocz": "1",
+        "liczba": "4",
+        "odsetek_chorych": "75.0"
+      },
+      {
+        "ekg_spocz": "2",
+        "liczba": "148",
+        "odsetek_chorych": "54.1"
+      }
+    ],
+    "dlawica_wysilkowa": [
+      {
+        "dlawica_wysilkowa": "0",
+        "liczba": "204",
+        "odsetek_chorych": "30.9"
+      },
+      {
+        "dlawica_wysilkowa": "1",
+        "liczba": "99",
+        "odsetek_chorych": "76.8"
+      }
+    ],
+    "liczba_naczyn": [
+      {
+        "liczba_naczyn": "0",
+        "liczba": "180",
+        "odsetek_chorych": "26.1"
+      },
+      {
+        "liczba_naczyn": "1",
+        "liczba": "65",
+        "odsetek_chorych": "67.7"
+      },
+      {
+        "liczba_naczyn": "2",
+        "liczba": "38",
+        "odsetek_chorych": "81.6"
+      },
+      {
+        "liczba_naczyn": "3",
+        "liczba": "20",
+        "odsetek_chorych": "85.0"
+      }
+    ],
+    "thal": [
+      {
+        "thal": "3",
+        "liczba": "168",
+        "odsetek_chorych": "22.6"
+      },
+      {
+        "thal": "6",
+        "liczba": "18",
+        "odsetek_chorych": "66.7"
+      },
+      {
+        "thal": "7",
+        "liczba": "117",
+        "odsetek_chorych": "76.1"
+      }
+    ]
+  },
+  "kor_choroba": {
+    "liczba_naczyn": 0.46,
+    "dlawica_wysilkowa": 0.432,
+    "oldpeak": 0.425,
+    "tetno_max": -0.417,
+    "plec": 0.277,
+    "wiek": 0.223,
+    "cisnienie_spocz": 0.151,
+    "cholesterol": 0.085,
+    "cukier_na_czczo": 0.025
+  },
+  "kor_choroba_spearman": {
+    "wiek": 0.237,
+    "cisnienie_spocz": 0.128,
+    "cholesterol": 0.121,
+    "tetno_max": -0.423,
+    "oldpeak": 0.413,
+    "liczba_naczyn": 0.488,
+    "plec": 0.277,
+    "cukier_na_czczo": 0.025,
+    "dlawica_wysilkowa": 0.432
+  },
+  "kor_wiek_tetno": -0.394,
+  "numpy": {
+    "wiek_mean": 54.43894389438944,
+    "wiek_median": 56.0,
+    "wiek_std": 9.038662442446746,
+    "chol_percentyle_25_50_75_95": [
+      211.0,
+      241.0,
+      275.0,
+      326.9
+    ],
+    "corr_wiek_tetno": -0.3938058059868211,
+    "chol_z_gt_3": 4,
+    "ryzyko": {
+      "pozostali": 250,
+      "wysokie ciśnienie i cholesterol": 53
+    },
+    "kat_cisnienia": {
+      "podwyższone": 145,
+      "nadciśnienie": 98,
+      "prawidłowe": 60
+    },
+    "polyfit_nachylenie": -0.9966418327714295,
+    "polyfit_wyraz_wolny": 203.8633895431179
+  },
+  "testy_chi2": {
+    "plec_x_choroba": {
+      "chi2": 23.22,
+      "dof": 1,
+      "p": 1.4463238972316478e-06,
+      "V_Cramera": 0.277
+    },
+    "grupa_wiekowa_x_choroba": {
+      "chi2": 28.39,
+      "dof": 3,
+      "p": 3.00179638329146e-06,
+      "V_Cramera": 0.306
+    }
+  },
+  "testy_mw": [
+    {
+      "zmienna": "wiek",
+      "mediana_chorzy": 58.0,
+      "mediana_zdrowi": 52.0,
+      "U": 14521.5,
+      "p": 3.9172727066945255e-05,
+      "istotne_0.05": true
+    },
+    {
+      "zmienna": "cisnienie_spocz",
+      "mediana_chorzy": 130.0,
+      "mediana_zdrowi": 130.0,
+      "U": 13086.0,
+      "p": 0.02597210717314442,
+      "istotne_0.05": true
+    },
+    {
+      "zmienna": "cholesterol",
+      "mediana_chorzy": 249.0,
+      "mediana_zdrowi": 234.5,
+      "U": 12997.5,
+      "p": 0.03535920137337742,
+      "istotne_0.05": true
+    },
+    {
+      "zmienna": "tetno_max",
+      "mediana_chorzy": 142.0,
+      "mediana_zdrowi": 161.0,
+      "U": 5806.5,
+      "p": 1.8610146112914352e-13,
+      "istotne_0.05": true
+    },
+    {
+      "zmienna": "oldpeak",
+      "mediana_chorzy": 1.4,
+      "mediana_zdrowi": 0.2,
+      "U": 16759.0,
+      "p": 6.813093818538458e-13,
+      "istotne_0.05": true
+    },
+    {
+      "zmienna": "liczba_naczyn",
+      "mediana_chorzy": 1.0,
+      "mediana_zdrowi": 0.0,
+      "U": 17084.5,
+      "p": 2.2212012634982263e-17,
+      "istotne_0.05": true
+    }
+  ],
+  "spearman_wiek_choroba_wg_plci": {
+    "Kobieta": {
+      "rho": 0.21,
+      "p": 0.038781706994837205,
+      "n": 97
+    },
+    "Mężczyzna": {
+      "rho": 0.295,
+      "p": 1.6287800441130737e-05,
+      "n": 206
+    }
+  },
+  "wykres3_punkty": [
+    {
+      "wiek": "[35, 40)",
+      "choroba_opis": "Brak choroby",
+      "n": 8,
+      "sr": 174.9,
+      "srodek": 37.5
+    },
+    {
+      "wiek": "[40, 45)",
+      "choroba_opis": "Brak choroby",
+      "n": 30,
+      "sr": 168.2,
+      "srodek": 42.5
+    },
+    {
+      "wiek": "[40, 45)",
+      "choroba_opis": "Choroba serca",
+      "n": 10,
+      "sr": 145.1,
+      "srodek": 42.5
+    },
+    {
+      "wiek": "[45, 50)",
+      "choroba_opis": "Brak choroby",
+      "n": 20,
+      "sr": 163.1,
+      "srodek": 47.5
+    },
+    {
+      "wiek": "[45, 50)",
+      "choroba_opis": "Choroba serca",
+      "n": 12,
+      "sr": 142.4,
+      "srodek": 47.5
+    },
+    {
+      "wiek": "[50, 55)",
+      "choroba_opis": "Brak choroby",
+      "n": 38,
+      "sr": 157.0,
+      "srodek": 52.5
+    },
+    {
+      "wiek": "[50, 55)",
+      "choroba_opis": "Choroba serca",
+      "n": 18,
+      "sr": 139.8,
+      "srodek": 52.5
+    },
+    {
+      "wiek": "[55, 60)",
+      "choroba_opis": "Brak choroby",
+      "n": 27,
+      "sr": 158.4,
+      "srodek": 57.5
+    },
+    {
+      "wiek": "[55, 60)",
+      "choroba_opis": "Choroba serca",
+      "n": 42,
+      "sr": 136.7,
+      "srodek": 57.5
+    },
+    {
+      "wiek": "[60, 65)",
+      "choroba_opis": "Brak choroby",
+      "n": 17,
+      "sr": 146.1,
+      "srodek": 62.5
+    },
+    {
+      "wiek": "[60, 65)",
+      "choroba_opis": "Choroba serca",
+      "n": 33,
+      "sr": 140.9,
+      "srodek": 62.5
+    },
+    {
+      "wiek": "[65, 70)",
+      "choroba_opis": "Brak choroby",
+      "n": 15,
+      "sr": 144.9,
+      "srodek": 67.5
+    },
+    {
+      "wiek": "[65, 70)",
+      "choroba_opis": "Choroba serca",
+      "n": 16,
+      "sr": 135.8,
+      "srodek": 67.5
+    },
+    {
+      "wiek": "[70, 75)",
+      "choroba_opis": "Brak choroby",
+      "n": 5,
+      "sr": 136.2,
+      "srodek": 72.5
+    }
+  ],
+  "wykres4_trend": {
+    "Brak choroby": {
+      "nachylenie": -1.06,
+      "wyraz_wolny": 213.9
+    },
+    "Choroba serca": {
+      "nachylenie": -0.37,
+      "wyraz_wolny": 160.1
+    }
+  },
+  "sql_tabele": {
+    "plec": 2,
+    "typy_bolu": 4,
+    "grupy_wiekowe": 4,
+    "pacjenci": 303,
+    "badania": 303,
+    "test_wysilkowy": 303,
+    "rozpoznanie": 303
+  },
+  "sql_fk_bledy": 0,
+  "sql": [
+    {
+      "nr": 1,
+      "tytul": "Podstawowe statystyki wieku (COUNT, MIN, MAX, AVG)",
+      "sql": "SELECT COUNT(*) AS liczba_pacjentow, MIN(wiek) AS wiek_min, MAX(wiek) AS wiek_max, ROUND(AVG(wiek), 1) AS wiek_sredni\nFROM pacjenci;",
+      "wiersze": 1,
+      "wynik": [
+        {
+          "liczba_pacjentow": 303,
+          "wiek_min": 29,
+          "wiek_max": 77,
+          "wiek_sredni": 54.4
+        }
+      ]
+    },
+    {
+      "nr": 2,
+      "tytul": "Liczba i odsetek chorych wg płci (JOIN, GROUP BY, SUM, AVG, ORDER BY)",
+      "sql": "SELECT pl.opis AS plec, COUNT(*) AS liczba, SUM(r.choroba) AS chorzy,\n       ROUND(100.0 * AVG(r.choroba), 1) AS odsetek_chorych\nFROM pacjenci p\nJOIN plec pl ON pl.kod = p.plec_kod\nJOIN rozpoznanie r ON r.id_pacjenta = p.id_pacjenta\nGROUP BY pl.opis\nORDER BY odsetek_chorych DESC;",
+      "wiersze": 2,
+      "wynik": [
+        {
+          "plec": "Mężczyzna",
+          "liczba": 206,
+          "chorzy": 114,
+          "odsetek_chorych": 55.3
+        },
+        {
+          "plec": "Kobieta",
+          "liczba": 97,
+          "chorzy": 25,
+          "odsetek_chorych": 25.8
+        }
+      ]
+    },
+    {
+      "nr": 3,
+      "tytul": "Mężczyźni 55+ z cholesterolem > 250 (WHERE, ORDER BY, LIMIT)",
+      "sql": "SELECT p.id_pacjenta, p.wiek, b.cholesterol, b.cisnienie_spocz, r.choroba\nFROM pacjenci p\nJOIN badania b ON b.id_pacjenta = p.id_pacjenta\nJOIN rozpoznanie r ON r.id_pacjenta = p.id_pacjenta\nWHERE p.plec_kod = 1 AND p.wiek >= 55 AND b.cholesterol > 250\nORDER BY b.cholesterol DESC\nLIMIT 10;",
+      "wiersze": 10,
+      "wynik": [
+        {
+          "id_pacjenta": 39,
+          "wiek": 55,
+          "cholesterol": 353,
+          "cisnienie_spocz": 132,
+          "choroba": 1
+        },
+        {
+          "id_pacjenta": 33,
+          "wiek": 64,
+          "cholesterol": 335,
+          "cisnienie_spocz": 140,
+          "choroba": 1
+        },
+        {
+          "id_pacjenta": 281,
+          "wiek": 57,
+          "cholesterol": 335,
+          "cisnienie_spocz": 110,
+          "choroba": 1
+        },
+        {
+          "id_pacjenta": 119,
+          "wiek": 63,
+          "cholesterol": 330,
+          "cisnienie_spocz": 130,
+          "choroba": 1
+        },
+        {
+          "id_pacjenta": 69,
+          "wiek": 59,
+          "cholesterol": 326,
+          "cisnienie_spocz": 170,
+          "choroba": 1
+        },
+        {
+          "id_pacjenta": 156,
+          "wiek": 70,
+          "cholesterol": 322,
+          "cisnienie_spocz": 130,
+          "choroba": 1
+        },
+        {
+          "id_pacjenta": 286,
+          "wiek": 58,
+          "cholesterol": 318,
+          "cisnienie_spocz": 114,
+          "choroba": 1
+        },
+        {
+          "id_pacjenta": 144,
+          "wiek": 64,
+          "cholesterol": 309,
+          "cisnienie_spocz": 125,
+          "choroba": 1
+        },
+        {
+          "id_pacjenta": 162,
+          "wiek": 77,
+          "cholesterol": 304,
+          "cisnienie_spocz": 125,
+          "choroba": 1
+        },
+        {
+          "id_pacjenta": 91,
+          "wiek": 66,
+          "cholesterol": 302,
+          "cisnienie_spocz": 120,
+          "choroba": 0
+        }
+      ]
+    },
+    {
+      "nr": 4,
+      "tytul": "Płeć × grupa wiekowa: liczba, chorzy, odsetek, średni cholesterol i ciśnienie (JOIN 4 tabel, GROUP BY)",
+      "sql": "SELECT pl.opis AS plec, g.nazwa AS grupa_wiekowa, COUNT(*) AS liczba, SUM(r.choroba) AS chorzy,\n       ROUND(100.0 * AVG(r.choroba), 1) AS odsetek_chorych,\n       ROUND(AVG(b.cholesterol), 1) AS sr_cholesterol, ROUND(AVG(b.cisnienie_spocz), 1) AS sr_cisnienie\nFROM pacjenci p\nJOIN plec pl ON pl.kod = p.plec_kod\nJOIN grupy_wiekowe g ON g.id_grupy = p.id_grupy\nJOIN rozpoznanie r ON r.id_pacjenta = p.id_pacjenta\nJOIN badania b ON b.id_pacjenta = p.id_pacjenta\nGROUP BY pl.opis, g.id_grupy\nORDER BY pl.opis, g.id_grupy;",
+      "wiersze": 8,
+      "wynik": [
+        {
+          "plec": "Kobieta",
+          "grupa_wiekowa": "do 44",
+          "liczba": 15,
+          "chorzy": 1,
+          "odsetek_chorych": 6.7,
+          "sr_cholesterol": 227.6,
+          "sr_cisnienie": 118.9
+        },
+        {
+          "plec": "Kobieta",
+          "grupa_wiekowa": "45–54",
+          "liczba": 25,
+          "chorzy": 1,
+          "odsetek_chorych": 4.0,
+          "sr_cholesterol": 245.4,
+          "sr_cisnienie": 128.2
+        },
+        {
+          "plec": "Kobieta",
+          "grupa_wiekowa": "55–64",
+          "liczba": 40,
+          "chorzy": 21,
+          "odsetek_chorych": 52.5,
+          "sr_cholesterol": 278.6,
+          "sr_cisnienie": 139.8
+        },
+        {
+          "plec": "Kobieta",
+          "grupa_wiekowa": "65+",
+          "liczba": 17,
+          "chorzy": 2,
+          "odsetek_chorych": 11.8,
+          "sr_cholesterol": 276.4,
+          "sr_cisnienie": 138.5
+        },
+        {
+          "plec": "Mężczyzna",
+          "grupa_wiekowa": "do 44",
+          "liczba": 40,
+          "chorzy": 13,
+          "odsetek_chorych": 32.5,
+          "sr_cholesterol": 228.2,
+          "sr_cisnienie": 125.8
+        },
+        {
+          "plec": "Mężczyzna",
+          "grupa_wiekowa": "45–54",
+          "liczba": 63,
+          "chorzy": 29,
+          "odsetek_chorych": 46.0,
+          "sr_cholesterol": 240.8,
+          "sr_cisnienie": 127.0
+        },
+        {
+          "plec": "Mężczyzna",
+          "grupa_wiekowa": "55–64",
+          "liczba": 79,
+          "chorzy": 54,
+          "odsetek_chorych": 68.4,
+          "sr_cholesterol": 241.2,
+          "sr_cisnienie": 134.7
+        },
+        {
+          "plec": "Mężczyzna",
+          "grupa_wiekowa": "65+",
+          "liczba": 24,
+          "chorzy": 18,
+          "odsetek_chorych": 75.0,
+          "sr_cholesterol": 250.5,
+          "sr_cisnienie": 137.1
+        }
+      ]
+    },
+    {
+      "nr": 5,
+      "tytul": "Grupy z co najmniej 20 pacjentami i odsetkiem chorych powyżej 50% (HAVING)",
+      "sql": "SELECT pl.opis AS plec, g.nazwa AS grupa_wiekowa, COUNT(*) AS liczba,\n       ROUND(100.0 * AVG(r.choroba), 1) AS odsetek_chorych\nFROM pacjenci p\nJOIN plec pl ON pl.kod = p.plec_kod\nJOIN grupy_wiekowe g ON g.id_grupy = p.id_grupy\nJOIN rozpoznanie r ON r.id_pacjenta = p.id_pacjenta\nGROUP BY pl.opis, g.id_grupy\nHAVING COUNT(*) >= 20 AND AVG(r.choroba) > 0.5\nORDER BY odsetek_chorych DESC;",
+      "wiersze": 3,
+      "wynik": [
+        {
+          "plec": "Mężczyzna",
+          "grupa_wiekowa": "65+",
+          "liczba": 24,
+          "odsetek_chorych": 75.0
+        },
+        {
+          "plec": "Mężczyzna",
+          "grupa_wiekowa": "55–64",
+          "liczba": 79,
+          "odsetek_chorych": 68.4
+        },
+        {
+          "plec": "Kobieta",
+          "grupa_wiekowa": "55–64",
+          "liczba": 40,
+          "odsetek_chorych": 52.5
+        }
+      ]
+    },
+    {
+      "nr": 6,
+      "tytul": "Typ bólu w klatce: liczba, wiek (MIN/AVG/MAX) i odsetek chorych (JOIN, GROUP BY)",
+      "sql": "SELECT tb.opis AS typ_bolu, COUNT(*) AS liczba, MIN(p.wiek) AS wiek_min, ROUND(AVG(p.wiek), 1) AS wiek_sr, MAX(p.wiek) AS wiek_max,\n       ROUND(100.0 * AVG(r.choroba), 1) AS odsetek_chorych\nFROM rozpoznanie r\nJOIN typy_bolu tb ON tb.kod = r.typ_bolu_kod\nJOIN pacjenci p ON p.id_pacjenta = r.id_pacjenta\nGROUP BY tb.opis\nORDER BY odsetek_chorych DESC;",
+      "wiersze": 4,
+      "wynik": [
+        {
+          "typ_bolu": "bezobjawowy",
+          "liczba": 144,
+          "wiek_min": 35,
+          "wiek_sr": 55.7,
+          "wiek_max": 77,
+          "odsetek_chorych": 72.9
+        },
+        {
+          "typ_bolu": "typowa dławica",
+          "liczba": 23,
+          "wiek_min": 34,
+          "wiek_sr": 55.9,
+          "wiek_max": 69,
+          "odsetek_chorych": 30.4
+        },
+        {
+          "typ_bolu": "ból niedławicowy",
+          "liczba": 86,
+          "wiek_min": 37,
+          "wiek_sr": 53.7,
+          "wiek_max": 76,
+          "odsetek_chorych": 20.9
+        },
+        {
+          "typ_bolu": "nietypowa dławica",
+          "liczba": 50,
+          "wiek_min": 29,
+          "wiek_sr": 51.4,
+          "wiek_max": 74,
+          "odsetek_chorych": 18.0
+        }
+      ]
+    },
+    {
+      "nr": 7,
+      "tytul": "Średnie wartości pomiarów u chorych i zdrowych (JOIN 3 tabel, AVG)",
+      "sql": "SELECT CASE r.choroba WHEN 1 THEN 'Choroba serca' ELSE 'Brak choroby' END AS status, COUNT(*) AS liczba,\n       ROUND(AVG(b.cisnienie_spocz), 1) AS sr_cisnienie, ROUND(AVG(b.cholesterol), 1) AS sr_cholesterol,\n       ROUND(AVG(t.tetno_max), 1) AS sr_tetno_max, ROUND(AVG(t.oldpeak), 2) AS sr_oldpeak\nFROM rozpoznanie r\nJOIN badania b ON b.id_pacjenta = r.id_pacjenta\nJOIN test_wysilkowy t ON t.id_pacjenta = r.id_pacjenta\nGROUP BY r.choroba;",
+      "wiersze": 2,
+      "wynik": [
+        {
+          "status": "Brak choroby",
+          "liczba": 164,
+          "sr_cisnienie": 129.3,
+          "sr_cholesterol": 242.6,
+          "sr_tetno_max": 158.4,
+          "sr_oldpeak": 0.59
+        },
+        {
+          "status": "Choroba serca",
+          "liczba": 139,
+          "sr_cisnienie": 134.6,
+          "sr_cholesterol": 251.5,
+          "sr_tetno_max": 139.3,
+          "sr_oldpeak": 1.57
+        }
+      ]
+    },
+    {
+      "nr": 8,
+      "tytul": "Dławica wysiłkowa wg płci i statusu (SUM, COUNT, GROUP BY)",
+      "sql": "SELECT pl.opis AS plec, r.choroba, COUNT(*) AS liczba, SUM(t.dlawica_wysilkowa) AS z_dlawica_wysilkowa\nFROM pacjenci p\nJOIN plec pl ON pl.kod = p.plec_kod\nJOIN rozpoznanie r ON r.id_pacjenta = p.id_pacjenta\nJOIN test_wysilkowy t ON t.id_pacjenta = p.id_pacjenta\nGROUP BY pl.opis, r.choroba\nORDER BY pl.opis, r.choroba;",
+      "wiersze": 4,
+      "wynik": [
+        {
+          "plec": "Kobieta",
+          "choroba": 0,
+          "liczba": 72,
+          "z_dlawica_wysilkowa": 8
+        },
+        {
+          "plec": "Kobieta",
+          "choroba": 1,
+          "liczba": 25,
+          "z_dlawica_wysilkowa": 14
+        },
+        {
+          "plec": "Mężczyzna",
+          "choroba": 0,
+          "liczba": 92,
+          "z_dlawica_wysilkowa": 15
+        },
+        {
+          "plec": "Mężczyzna",
+          "choroba": 1,
+          "liczba": 114,
+          "z_dlawica_wysilkowa": 62
+        }
+      ]
+    },
+    {
+      "nr": 9,
+      "tytul": "10 pacjentów z największym obniżeniem odcinka ST – oldpeak (ORDER BY, LIMIT)",
+      "sql": "SELECT p.id_pacjenta, p.wiek, pl.opis AS plec, t.oldpeak, t.tetno_max, r.num\nFROM pacjenci p\nJOIN plec pl ON pl.kod = p.plec_kod\nJOIN test_wysilkowy t ON t.id_pacjenta = p.id_pacjenta\nJOIN rozpoznanie r ON r.id_pacjenta = p.id_pacjenta\nORDER BY t.oldpeak DESC, p.wiek\nLIMIT 10;",
+      "wiersze": 10,
+      "wynik": [
+        {
+          "id_pacjenta": 92,
+          "wiek": 62,
+          "plec": "Kobieta",
+          "oldpeak": 6.2,
+          "tetno_max": 145,
+          "num": 3
+        },
+        {
+          "id_pacjenta": 124,
+          "wiek": 55,
+          "plec": "Mężczyzna",
+          "oldpeak": 5.6,
+          "tetno_max": 111,
+          "num": 3
+        },
+        {
+          "id_pacjenta": 286,
+          "wiek": 58,
+          "plec": "Mężczyzna",
+          "oldpeak": 4.4,
+          "tetno_max": 140,
+          "num": 4
+        },
+        {
+          "id_pacjenta": 192,
+          "wiek": 51,
+          "plec": "Mężczyzna",
+          "oldpeak": 4.2,
+          "tetno_max": 122,
+          "num": 3
+        },
+        {
+          "id_pacjenta": 184,
+          "wiek": 59,
+          "plec": "Mężczyzna",
+          "oldpeak": 4.2,
+          "tetno_max": 145,
+          "num": 0
+        },
+        {
+          "id_pacjenta": 127,
+          "wiek": 56,
+          "plec": "Kobieta",
+          "oldpeak": 4.0,
+          "tetno_max": 133,
+          "num": 3
+        },
+        {
+          "id_pacjenta": 122,
+          "wiek": 63,
+          "plec": "Kobieta",
+          "oldpeak": 4.0,
+          "tetno_max": 154,
+          "num": 4
+        },
+        {
+          "id_pacjenta": 294,
+          "wiek": 63,
+          "plec": "Mężczyzna",
+          "oldpeak": 4.0,
+          "tetno_max": 144,
+          "num": 2
+        },
+        {
+          "id_pacjenta": 212,
+          "wiek": 38,
+          "plec": "Mężczyzna",
+          "oldpeak": 3.8,
+          "tetno_max": 182,
+          "num": 4
+        },
+        {
+          "id_pacjenta": 70,
+          "wiek": 46,
+          "plec": "Mężczyzna",
+          "oldpeak": 3.6,
+          "tetno_max": 147,
+          "num": 1
+        }
+      ]
+    },
+    {
+      "nr": 10,
+      "tytul": "Pacjenci z cholesterolem powyżej średniej – podzapytanie (WHERE, COUNT, GROUP BY)",
+      "sql": "SELECT pl.opis AS plec, COUNT(*) AS powyzej_sredniej_chol, ROUND(100.0 * AVG(r.choroba), 1) AS odsetek_chorych\nFROM badania b\nJOIN pacjenci p ON p.id_pacjenta = b.id_pacjenta\nJOIN plec pl ON pl.kod = p.plec_kod\nJOIN rozpoznanie r ON r.id_pacjenta = b.id_pacjenta\nWHERE b.cholesterol > (SELECT AVG(cholesterol) FROM badania)\nGROUP BY pl.opis;",
+      "wiersze": 2,
+      "wynik": [
+        {
+          "plec": "Kobieta",
+          "powyzej_sredniej_chol": 53,
+          "odsetek_chorych": 30.2
+        },
+        {
+          "plec": "Mężczyzna",
+          "powyzej_sredniej_chol": 84,
+          "odsetek_chorych": 69.0
+        }
+      ]
+    },
+    {
+      "nr": 11,
+      "tytul": "Kategorie ciśnienia spoczynkowego a choroba (CASE, GROUP BY, HAVING)",
+      "sql": "SELECT CASE WHEN b.cisnienie_spocz < 120 THEN '1. prawidłowe (<120)'\n            WHEN b.cisnienie_spocz < 140 THEN '2. podwyższone (120–139)'\n            ELSE '3. nadciśnienie (>=140)' END AS kategoria_cisnienia,\n       COUNT(*) AS liczba, ROUND(100.0 * AVG(r.choroba), 1) AS odsetek_chorych\nFROM badania b\nJOIN rozpoznanie r ON r.id_pacjenta = b.id_pacjenta\nGROUP BY kategoria_cisnienia\nHAVING COUNT(*) >= 10\nORDER BY kategoria_cisnienia;",
+      "wiersze": 3,
+      "wynik": [
+        {
+          "kategoria_cisnienia": "1. prawidłowe (<120)",
+          "liczba": 60,
+          "odsetek_chorych": 38.3
+        },
+        {
+          "kategoria_cisnienia": "2. podwyższone (120–139)",
+          "liczba": 145,
+          "odsetek_chorych": 42.8
+        },
+        {
+          "kategoria_cisnienia": "3. nadciśnienie (>=140)",
+          "liczba": 98,
+          "odsetek_chorych": 55.1
+        }
+      ]
+    },
+    {
+      "nr": 12,
+      "tytul": "Najmłodszy i najstarszy chory oraz średni wiek chorych wg płci (MIN, MAX, AVG, WHERE)",
+      "sql": "SELECT pl.opis AS plec, COUNT(*) AS chorzy, MIN(p.wiek) AS najmlodszy, MAX(p.wiek) AS najstarszy, ROUND(AVG(p.wiek), 1) AS wiek_sredni\nFROM pacjenci p\nJOIN plec pl ON pl.kod = p.plec_kod\nJOIN rozpoznanie r ON r.id_pacjenta = p.id_pacjenta\nWHERE r.choroba = 1\nGROUP BY pl.opis;",
+      "wiersze": 2,
+      "wynik": [
+        {
+          "plec": "Kobieta",
+          "chorzy": 25,
+          "najmlodszy": 43,
+          "najstarszy": 66,
+          "wiek_sredni": 59.1
+        },
+        {
+          "plec": "Mężczyzna",
+          "chorzy": 114,
+          "najmlodszy": 35,
+          "najstarszy": 77,
+          "wiek_sredni": 56.1
+        }
+      ]
+    },
+    {
+      "nr": 13,
+      "tytul": "Odsetek chorych wg liczby zwężonych naczyń (GROUP BY, HAVING, COUNT, AVG)",
+      "sql": "SELECT t.liczba_naczyn, COUNT(*) AS liczba, SUM(r.choroba) AS chorzy, ROUND(100.0 * AVG(r.choroba), 1) AS odsetek_chorych\nFROM test_wysilkowy t\nJOIN rozpoznanie r ON r.id_pacjenta = t.id_pacjenta\nGROUP BY t.liczba_naczyn\nHAVING COUNT(*) >= 5\nORDER BY t.liczba_naczyn;",
+      "wiersze": 4,
+      "wynik": [
+        {
+          "liczba_naczyn": 0,
+          "liczba": 180,
+          "chorzy": 47,
+          "odsetek_chorych": 26.1
+        },
+        {
+          "liczba_naczyn": 1,
+          "liczba": 65,
+          "chorzy": 44,
+          "odsetek_chorych": 67.7
+        },
+        {
+          "liczba_naczyn": 2,
+          "liczba": 38,
+          "chorzy": 31,
+          "odsetek_chorych": 81.6
+        },
+        {
+          "liczba_naczyn": 3,
+          "liczba": 20,
+          "chorzy": 17,
+          "odsetek_chorych": 85.0
+        }
+      ]
+    }
+  ],
+  "ml_podzial": {
+    "train": 242,
+    "test": 61,
+    "cechy": [
+      "wiek",
+      "cisnienie_spocz",
+      "cholesterol",
+      "tetno_max",
+      "oldpeak",
+      "liczba_naczyn",
+      "typ_bolu",
+      "ekg_spocz",
+      "nachylenie_st",
+      "thal",
+      "plec",
+      "cukier_na_czczo",
+      "dlawica_wysilkowa"
+    ]
+  },
+  "ml_wyniki": [
+    {
+      "Model": "Regresja logistyczna",
+      "Accuracy (test)": 0.869,
+      "Precision": 0.812,
+      "Recall": 0.929,
+      "F1": 0.867,
+      "ROC AUC": 0.958,
+      "CV accuracy (śr.)": 0.848,
+      "CV accuracy (odch.)": 0.038,
+      "CV ROC AUC (śr.)": 0.916
+    },
+    {
+      "Model": "Drzewo decyzyjne",
+      "Accuracy (test)": 0.787,
+      "Precision": 0.742,
+      "Recall": 0.821,
+      "F1": 0.78,
+      "ROC AUC": 0.86,
+      "CV accuracy (śr.)": 0.765,
+      "CV accuracy (odch.)": 0.064,
+      "CV ROC AUC (śr.)": 0.786
+    },
+    {
+      "Model": "Las losowy",
+      "Accuracy (test)": 0.885,
+      "Precision": 0.818,
+      "Recall": 0.964,
+      "F1": 0.885,
+      "ROC AUC": 0.947,
+      "CV accuracy (śr.)": 0.828,
+      "CV accuracy (odch.)": 0.026,
+      "CV ROC AUC (śr.)": 0.911
+    },
+    {
+      "Model": "kNN (k=11)",
+      "Accuracy (test)": 0.869,
+      "Precision": 0.833,
+      "Recall": 0.893,
+      "F1": 0.862,
+      "ROC AUC": 0.948,
+      "CV accuracy (śr.)": 0.828,
+      "CV accuracy (odch.)": 0.03,
+      "CV ROC AUC (śr.)": 0.894
+    }
+  ],
+  "ml_najlepszy_cv": "Regresja logistyczna",
+  "ml_rf_tuned": {
+    "najlepsze_parametry": {
+      "clf__max_depth": null,
+      "clf__min_samples_leaf": 3,
+      "clf__n_estimators": 100
+    },
+    "cv_roc_auc_train": 0.9,
+    "accuracy": 0.885,
+    "precision": 0.839,
+    "recall": 0.929,
+    "f1": 0.881,
+    "roc_auc": 0.951
+  },
+  "ml_macierz_pomylek": {
+    "model": "Regresja logistyczna",
+    "TN": 27,
+    "FP": 6,
+    "FN": 2,
+    "TP": 26
+  },
+  "ml_waznosc_cech": {
+    "typ_bolu_4": 0.1106,
+    "liczba_naczyn": 0.1081,
+    "thal_3": 0.1059,
+    "thal_7": 0.1015,
+    "tetno_max": 0.0937,
+    "oldpeak": 0.0853,
+    "dlawica_wysilkowa": 0.0613,
+    "cholesterol": 0.0581,
+    "wiek": 0.0554,
+    "nachylenie_st_1": 0.0479
+  },
+  "ml_podgrupy_plec": [
+    {
+      "plec_opis": "Kobieta",
+      "n": 97.0,
+      "chorzy": 25.0,
+      "accuracy": 0.887,
+      "czułość": 0.68,
+      "swoistość": 0.958
+    },
+    {
+      "plec_opis": "Mężczyzna",
+      "n": 206.0,
+      "chorzy": 114.0,
+      "accuracy": 0.83,
+      "czułość": 0.816,
+      "swoistość": 0.848
+    }
+  ],
+  "ml_podgrupy_wiek": [
+    {
+      "grupa_wiekowa": "do 44",
+      "n": 55.0,
+      "chorzy": 14.0,
+      "accuracy": 0.927,
+      "czułość": 0.786,
+      "swoistość": 0.976
+    },
+    {
+      "grupa_wiekowa": "45–54",
+      "n": 88.0,
+      "chorzy": 30.0,
+      "accuracy": 0.864,
+      "czułość": 0.8,
+      "swoistość": 0.897
+    },
+    {
+      "grupa_wiekowa": "55–64",
+      "n": 119.0,
+      "chorzy": 75.0,
+      "accuracy": 0.79,
+      "czułość": 0.76,
+      "swoistość": 0.841
+    },
+    {
+      "grupa_wiekowa": "65+",
+      "n": 41.0,
+      "chorzy": 20.0,
+      "accuracy": 0.878,
+      "czułość": 0.9,
+      "swoistość": 0.857
+    }
+  ],
+  "ml_podgrupy_plec_wiek": [
+    {
+      "plec_opis": "Kobieta",
+      "grupa_wiekowa": "do 44",
+      "n": 15.0,
+      "chorzy": 1.0,
+      "accuracy": 1.0,
+      "czułość": 1.0,
+      "swoistość": 1.0
+    },
+    {
+      "plec_opis": "Kobieta",
+      "grupa_wiekowa": "45–54",
+      "n": 25.0,
+      "chorzy": 1.0,
+      "accuracy": 0.96,
+      "czułość": 1.0,
+      "swoistość": 0.958
+    },
+    {
+      "plec_opis": "Kobieta",
+      "grupa_wiekowa": "55–64",
+      "n": 40.0,
+      "chorzy": 21.0,
+      "accuracy": 0.775,
+      "czułość": 0.619,
+      "swoistość": 0.947
+    },
+    {
+      "plec_opis": "Kobieta",
+      "grupa_wiekowa": "65+",
+      "n": 17.0,
+      "chorzy": 2.0,
+      "accuracy": 0.941,
+      "czułość": 1.0,
+      "swoistość": 0.933
+    },
+    {
+      "plec_opis": "Mężczyzna",
+      "grupa_wiekowa": "do 44",
+      "n": 40.0,
+      "chorzy": 13.0,
+      "accuracy": 0.9,
+      "czułość": 0.769,
+      "swoistość": 0.963
+    },
+    {
+      "plec_opis": "Mężczyzna",
+      "grupa_wiekowa": "45–54",
+      "n": 63.0,
+      "chorzy": 29.0,
+      "accuracy": 0.825,
+      "czułość": 0.793,
+      "swoistość": 0.853
+    },
+    {
+      "plec_opis": "Mężczyzna",
+      "grupa_wiekowa": "55–64",
+      "n": 79.0,
+      "chorzy": 54.0,
+      "accuracy": 0.797,
+      "czułość": 0.815,
+      "swoistość": 0.76
+    },
+    {
+      "plec_opis": "Mężczyzna",
+      "grupa_wiekowa": "65+",
+      "n": 24.0,
+      "chorzy": 18.0,
+      "accuracy": 0.833,
+      "czułość": 0.889,
+      "swoistość": 0.667
+    }
+  ],
+  "ml_oof_accuracy": 0.848,
+  "pamiec_df": {
+    "rekordy": 303,
+    "kb_calosc": 54.2,
+    "bajtow_na_rekord": 183.0,
+    "kolumny_top": [
+      {
+        "kolumna": "typ_bolu_opis",
+        "KB": 6.68,
+        "% całości": 12.3
+      },
+      {
+        "kolumna": "choroba_opis",
+        "KB": 6.09,
+        "% całości": 11.3
+      },
+      {
+        "kolumna": "plec_opis",
+        "KB": 5.28,
+        "% całości": 9.8
+      },
+      {
+        "kolumna": "typ_bolu",
+        "KB": 2.37,
+        "% całości": 4.4
+      },
+      {
+        "kolumna": "plec",
+        "KB": 2.37,
+        "% całości": 4.4
+      },
+      {
+        "kolumna": "wiek",
+        "KB": 2.37,
+        "% całości": 4.4
+      }
+    ]
+  },
+  "pamiec_optymalizacja": {
+    "przed_kb": 54.2,
+    "po_kb": 7.9,
+    "oszczednosc_proc": 85.4
+  },
+  "skalowanie": [
+    {
+      "mnoznik": 1,
+      "rekordy": 303,
+      "pamiec_MB_oryginal": 0.05,
+      "pamiec_MB_zoptymalizowana": 0.01,
+      "groupby_s_oryginal": 0.0012,
+      "groupby_s_zoptymalizowana": 0.0014
+    },
+    {
+      "mnoznik": 10,
+      "rekordy": 3030,
+      "pamiec_MB_oryginal": 0.53,
+      "pamiec_MB_zoptymalizowana": 0.07,
+      "groupby_s_oryginal": 0.0012,
+      "groupby_s_zoptymalizowana": 0.0013
+    },
+    {
+      "mnoznik": 100,
+      "rekordy": 30300,
+      "pamiec_MB_oryginal": 5.26,
+      "pamiec_MB_zoptymalizowana": 0.72,
+      "groupby_s_oryginal": 0.0027,
+      "groupby_s_zoptymalizowana": 0.0026
+    },
+    {
+      "mnoznik": 1000,
+      "rekordy": 303000,
+      "pamiec_MB_oryginal": 52.59,
+      "pamiec_MB_zoptymalizowana": 7.22,
+      "groupby_s_oryginal": 0.0215,
+      "groupby_s_zoptymalizowana": 0.0227
+    },
+    {
+      "mnoznik": 10000,
+      "rekordy": 3030000,
+      "pamiec_MB_oryginal": 525.91,
+      "pamiec_MB_zoptymalizowana": 72.24,
+      "groupby_s_oryginal": 0.1948,
+      "groupby_s_zoptymalizowana": 0.1991
+    }
+  ],
+  "ekstrapolacja_GB": {
+    "10 000 000 rekordów": 1.7,
+    "100 000 000 rekordów": 16.9,
+    "1 000 000 000 rekordów": 169.5
+  },
+  "big_plik": {
+    "rekordy": 3030000,
+    "rozmiar_MB": 78,
+    "zapis_s": 4.6,
+    "porownanie": [
+      {
+        "Metoda": "Pandas – cały plik",
+        "Czas [s]": 0.58,
+        "Szczytowe RAM [MB]": 487,
+        "Wynik zgodny z pandas": true
+      },
+      {
+        "Metoda": "Pandas – chunksize=250 000",
+        "Czas [s]": 1.1,
+        "Szczytowe RAM [MB]": 136,
+        "Wynik zgodny z pandas": true
+      },
+      {
+        "Metoda": "Polars (lazy)",
+        "Czas [s]": 0.18,
+        "Szczytowe RAM [MB]": 232,
+        "Wynik zgodny z pandas": true
+      },
+      {
+        "Metoda": "Dask",
+        "Czas [s]": 0.72,
+        "Szczytowe RAM [MB]": 494,
+        "Wynik zgodny z pandas": true
+      },
+      {
+        "Metoda": "Punkt odniesienia (sam interpreter + pandas)",
+        "Czas [s]": 0.0,
+        "Szczytowe RAM [MB]": 86,
+        "Wynik zgodny z pandas": null
+      }
+    ],
+    "pamiec_df_cale_MB": 179.4,
+    "pamiec_chunk_MB": 14.8,
+    "liczba_chunkow": 13
+  },
+  "odpowiedzi_big_data": "\n**1. Czy dataset można przechowywać w pamięci?** Tak. Zbiór Cleveland (303 rekordów) zajmuje w pamięci tylko 54,2 KB. Nawet po zasymulowanym powieleniu 10 000× (3,03 mln rekordów) DataFrame zajmuje ok. 525,9 MB, więc mieści się w pamięci zwykłego komputera. Problem pojawia się dopiero przy setkach milionów rekordów: ekstrapolacja liniowa daje ok. 1,7 GB dla 10 mln, 16,9 GB dla 100 mln i 169,5 GB dla miliarda rekordów.\n\n**2. Ile pamięci zajmuje DataFrame i które kolumny zajmują jej najwięcej?** 54,2 KB, czyli ok. 183 bajtów na rekord. Najwięcej zajmują kolumny tekstowe: `typ_bolu_opis` (6,7 KB, 12,3%), `choroba_opis` (6,1 KB, 11,3%), `plec_opis` (5,3 KB, 9,8%). Kolumny liczbowe `int64` zajmują po 2,4 KB (8 bajtów na wartość), choć ich wartości mieszczą się w 1 bajcie.\n\n**3. Co stanie się po zwiększeniu liczby rekordów 10- lub 100-krotnie?** Pamięć rośnie liniowo wraz z liczbą rekordów: 10× to 0,53 MB, 100× to 5,26 MB, 1 000× to 52,6 MB, 10 000× to 525,9 MB. Czas operacji `groupby` rośnie w podobnym tempie: 1,20 ms (1×), 2,7 ms (100×), 194,8 ms (10 000×). Dla Cleveland skalowanie nie jest więc problemem, a koszt rośnie dopiero przy dużych wolumenach.\n\n**4. Jak można ograniczyć zużycie pamięci?** (a) Dobór typów: `int8`/`int16` zamiast `int64`, `float32` zamiast `float64`, `category` dla kolumn tekstowych o kilku wartościach; zmniejszyło to DataFrame z 54,2 KB do 7,9 KB (oszczędność 85,4%), a przy 10 000× z 525,9 MB do 72,2 MB. (b) Wczytywanie tylko potrzebnych kolumn (`usecols`) i zadanie typów przy wczytywaniu (`dtype`). (c) Przetwarzanie partiami (`chunksize`). (d) Zapis w formacie kolumnowym (Parquet) zamiast CSV.\n\n**5. Jak działa `chunksize`?** `pd.read_csv(plik, chunksize=N)` zwraca iterator, który w każdej iteracji wczytuje kolejne N wierszy jako osobny DataFrame. Dla każdej partii liczymy wynik cząstkowy (suma i liczba chorych w grupach), a potem łączymy te wyniki. Dla pliku 3,03 mln rekordów (78 MB) użyto 13 partii po 250 000 rekordów: jedna partia zajmuje 14,8 MB, a cały plik wczytany naraz 179,4 MB. Szczytowe zużycie RAM procesu (razem z interpreterem i bibliotekami, ok. 86 MB) wyniosło 136 MB wobec 487 MB przy wczytaniu całości, a wynik jest identyczny. Metoda działa dla operacji, które da się złożyć z wyników cząstkowych (suma, liczność, min, max, średnia jako suma/liczność); operacje wymagające wszystkich danych naraz (mediana, sortowanie całości) wymagają innych technik.\n\n**6. Czy lepiej wykorzystać Pandas, Polars, Dask czy Spark?** Pomiar na tym samym pliku (3,03 mln rekordów): Pandas 0,58 s i 487 MB; Pandas z `chunksize` 1,10 s i 136 MB; Polars 0,18 s i 232 MB; Dask 0,72 s i 494 MB (czasy orientacyjne, jedno uruchomienie). Wszystkie metody dały identyczny wynik. Wnioski: dla danych mieszczących się w pamięci (jak Cleveland) wystarcza **Pandas**; **Polars** (wielowątkowy, leniwy, kolumnowy) jest zwykle najszybszy i oszczędniejszy, więc warto go użyć, gdy dane rosną; **Dask** przy tym rozmiarze nie daje przewagi (narzut organizacji zadań), a jego sens zaczyna się przy danych większych niż RAM lub na wielu rdzeniach i maszynach; **PySpark** (nie testowany tutaj, wymaga środowiska Java/klastra) ma sens dopiero przy danych rzędu dziesiątek–setek GB rozproszonych na klastrze.\n\n**Operacje, które można zoptymalizować:** wczytywanie wybranych kolumn, dobór typów, operacje wektorowe zamiast pętli, agregacje na kolumnach `category`, format Parquet zamiast CSV, przetwarzanie partiami oraz próbkowanie danych na etapie eksploracji.\n"
+}
